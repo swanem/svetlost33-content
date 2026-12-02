@@ -1,0 +1,26 @@
+{
+  "schema_version": "svetlost33-module-manifest-2",
+  "module_id": "saints-v1",
+  "module_type": "library",
+  "version": "2026.10.26",
+  "revision": 8,
+  "key_id": "svetlost33-content-2026-key-1",
+  "capabilities": [
+    "saints-v1"
+  ],
+  "dependencies": [
+    {
+      "module_id": "calendar-2026-r1",
+      "version": "2026.10.26"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/saints-v1.json",
+      "bytes": 399134,
+      "sha256": "5c2c1d6e1f89fc6111240e001d8561c09ce79d9a5bc046aff33c61112e600bbd",
+      "content_type": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}
