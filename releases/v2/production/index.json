@@ -1,16 +1,16 @@
 {
   "schema_version": "svetlost33-m0-index-2",
-  "sequence": 19,
-  "issued_at": "2026-11-22T12:37:31.954Z",
+  "sequence": 20,
+  "issued_at": "2026-12-02T18:51:46.892Z",
   "expires_at": "2027-02-01T00:00:00Z",
   "key_id": "svetlost33-content-2026-key-1",
   "channels": {
     "production": {
-      "release_set_id": "shared-gospel-2026-11-22-m0v2-s19",
-      "path": "releases/shared-gospel-2026-11-22-m0v2-s19/release-set.json",
-      "bytes": 3923,
-      "sha256": "572453fde25d510119081922de75a04b91c5269c8e3c84f497c255b500995ecc",
-      "signature_path": "releases/shared-gospel-2026-11-22-m0v2-s19/release-set.sig"
+      "release_set_id": "shared-commemorations-2026-12-02-m0v2-s20",
+      "path": "releases/shared-commemorations-2026-12-02-m0v2-s20/release-set.json",
+      "bytes": 3966,
+      "sha256": "05c45cc294d553e3c4ceb82c7e406673f74aa4d66fd43bcd458ac38ef806da36",
+      "signature_path": "releases/shared-commemorations-2026-12-02-m0v2-s20/release-set.sig"
     }
   }
 }
