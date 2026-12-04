@@ -1,0 +1,30 @@
+{
+  "schema_version": "svetlost33-module-manifest-2",
+  "module_id": "liturgical-catalog-v1",
+  "module_type": "library",
+  "version": "2026.12.4",
+  "revision": 1,
+  "key_id": "svetlost33-content-2026-key-1",
+  "capabilities": [
+    "liturgical-catalog-v1"
+  ],
+  "dependencies": [
+    {
+      "module_id": "calendar-2026-r1",
+      "version": "2026.10.26"
+    },
+    {
+      "module_id": "saints-v1",
+      "version": "2026.12.2"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/liturgical-catalog-v1.json",
+      "bytes": 364412,
+      "sha256": "b411e726996ffaee78fb50cfef865eeea77147644fc80084473c827792e07c20",
+      "content_type": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}

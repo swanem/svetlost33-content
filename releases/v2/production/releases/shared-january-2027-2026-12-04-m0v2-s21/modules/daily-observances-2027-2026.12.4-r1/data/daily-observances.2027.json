@@ -1,0 +1,6217 @@
+{
+  "schema_version": "svetlost33-daily-observances-1",
+  "version": "2026.12.4",
+  "revision": 1,
+  "review_status": "approved",
+  "approval_id": "user-january-2026-12-04",
+  "calendar_profile_id": "spc-rs-ba-julian-v1",
+  "civil_year": 2027,
+  "calendar_binding": {
+    "module_id": "calendar-2027-annual-v2",
+    "version": "2026.12.4",
+    "revision": 1,
+    "manifest_sha256": "07e5213b39ca43a4f66b4d4c76df1fe4db9c497b6292baf1189bd64f99f96e28",
+    "path": "data/calendar.2027.json",
+    "sha256": "fef7a070ebda96b894ed9c1b36ae963614eec8bc8eb23c7b4b6a47b8d3d00c27"
+  },
+  "catalog_binding": {
+    "module_id": "liturgical-catalog-v1",
+    "version": "2026.12.4",
+    "revision": 1,
+    "manifest_sha256": "44ac5e71d70cdb10b50758a8db2b5544295eb61a64df38202e60eadbb637dac8",
+    "path": "data/liturgical-catalog-v1.json",
+    "sha256": "b411e726996ffaee78fb50cfef865eeea77147644fc80084473c827792e07c20"
+  },
+  "article_bindings": [
+    {
+      "id": "january-library",
+      "format": "saints-library-v2",
+      "module_id": "saints-library-v2",
+      "version": "2026.12.4",
+      "revision": 1,
+      "manifest_sha256": "a884c51435a00df7fe3014caf3b7691e932a9ed0cf3c453012e2fb521a91aa71",
+      "path": "data/saints-library-v2.json",
+      "sha256": "c1b3bc48dcef72a48d5bdc9674eb2eaf2edbfea34e72e86980e98816715d884a"
+    }
+  ],
+  "article_links": [
+    {
+      "article_binding_id": "january-library",
+      "article_id": "boniface-tarsus",
+      "subject_ids": [
+        "saint-boniface-tarsus"
+      ],
+      "observance_id": "obs-boniface-tarsus",
+      "source_ids": [
+        "mcp-january-01"
+      ],
+      "review_record_id": "link-boniface-tarsus"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "ignatius-godbearer",
+      "subject_ids": [
+        "saint-ignatius-godbearer"
+      ],
+      "observance_id": "obs-ignatius-godbearer",
+      "source_ids": [
+        "mcp-january-02"
+      ],
+      "review_record_id": "link-ignatius-godbearer"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "juliana-nicomedia",
+      "subject_ids": [
+        "saint-juliana-nicomedia"
+      ],
+      "observance_id": "obs-juliana-nicomedia",
+      "source_ids": [
+        "mcp-january-03"
+      ],
+      "review_record_id": "link-juliana-nicomedia"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "anastasia-sirmium",
+      "subject_ids": [
+        "saint-anastasia-sirmium"
+      ],
+      "observance_id": "obs-anastasia-sirmium",
+      "source_ids": [
+        "mcp-january-04"
+      ],
+      "review_record_id": "link-anastasia-sirmium"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "ten-martyrs-crete",
+      "subject_ids": [
+        "group-ten-martyrs-crete"
+      ],
+      "observance_id": "obs-ten-martyrs-crete",
+      "source_ids": [
+        "mcp-january-05"
+      ],
+      "review_record_id": "link-ten-martyrs-crete"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "nativity-eve",
+      "subject_ids": [],
+      "observance_id": "obs-nativity-eve",
+      "source_ids": [
+        "mcp-january-06"
+      ],
+      "review_record_id": "link-nativity-eve"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "nativity-christ",
+      "subject_ids": [],
+      "observance_id": "obs-nativity-christ",
+      "source_ids": [
+        "mcp-january-07"
+      ],
+      "review_record_id": "link-nativity-christ"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "theotokos-synaxis",
+      "subject_ids": [],
+      "observance_id": "obs-theotokos-synaxis",
+      "source_ids": [
+        "mcp-january-08"
+      ],
+      "review_record_id": "link-theotokos-synaxis"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "stephen-protomartyr",
+      "subject_ids": [
+        "saint-stephen-protomartyr"
+      ],
+      "observance_id": "obs-stephen-protomartyr",
+      "source_ids": [
+        "mcp-january-09"
+      ],
+      "review_record_id": "link-stephen-protomartyr"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "martyrs-nicomedia-twenty-thousand",
+      "subject_ids": [
+        "group-martyrs-nicomedia-twenty-thousand"
+      ],
+      "observance_id": "obs-martyrs-nicomedia-twenty-thousand",
+      "source_ids": [
+        "mcp-january-10"
+      ],
+      "review_record_id": "link-martyrs-nicomedia-twenty-thousand"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "holy-innocents-bethlehem",
+      "subject_ids": [
+        "group-holy-innocents-bethlehem"
+      ],
+      "observance_id": "obs-holy-innocents-bethlehem",
+      "source_ids": [
+        "mcp-january-11"
+      ],
+      "review_record_id": "link-holy-innocents-bethlehem"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "anysia-thessalonica",
+      "subject_ids": [
+        "saint-anysia-thessalonica"
+      ],
+      "observance_id": "obs-anysia-thessalonica",
+      "source_ids": [
+        "mcp-january-12"
+      ],
+      "review_record_id": "link-anysia-thessalonica"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "melania-younger",
+      "subject_ids": [
+        "saint-melania-younger"
+      ],
+      "observance_id": "obs-melania-younger",
+      "source_ids": [
+        "mcp-january-13"
+      ],
+      "review_record_id": "link-melania-younger"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "circumcision-christ",
+      "subject_ids": [],
+      "observance_id": "obs-circumcision-christ",
+      "source_ids": [
+        "mcp-january-14"
+      ],
+      "review_record_id": "link-circumcision-christ"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "seraphim-sarov",
+      "subject_ids": [
+        "saint-seraphim-sarov"
+      ],
+      "observance_id": "obs-seraphim-sarov",
+      "source_ids": [
+        "mcp-january-15"
+      ],
+      "review_record_id": "link-seraphim-sarov"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "malachi-prophet",
+      "subject_ids": [
+        "saint-malachi-prophet"
+      ],
+      "observance_id": "obs-malachi-prophet",
+      "source_ids": [
+        "mcp-january-16"
+      ],
+      "review_record_id": "link-malachi-prophet"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "seventy-apostles-synaxis",
+      "subject_ids": [
+        "group-seventy-apostles-synaxis"
+      ],
+      "observance_id": "obs-seventy-apostles-synaxis",
+      "source_ids": [
+        "mcp-january-17"
+      ],
+      "review_record_id": "link-seventy-apostles-synaxis"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "theophany-eve",
+      "subject_ids": [],
+      "observance_id": "obs-theophany-eve",
+      "source_ids": [
+        "mcp-january-18"
+      ],
+      "review_record_id": "link-theophany-eve"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "theophany",
+      "subject_ids": [],
+      "observance_id": "obs-theophany",
+      "source_ids": [
+        "mcp-january-19"
+      ],
+      "review_record_id": "link-theophany"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "john-baptist-synaxis",
+      "subject_ids": [
+        "saint-john-baptist"
+      ],
+      "observance_id": "obs-john-baptist-synaxis",
+      "source_ids": [
+        "mcp-january-20"
+      ],
+      "review_record_id": "link-john-baptist-synaxis"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "julian-basilissa-egypt",
+      "subject_ids": [
+        "group-julian-basilissa-egypt"
+      ],
+      "observance_id": "obs-julian-basilissa-egypt",
+      "source_ids": [
+        "mcp-january-21"
+      ],
+      "review_record_id": "link-julian-basilissa-egypt"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "polyeuctus-melitene",
+      "subject_ids": [
+        "saint-polyeuctus-melitene"
+      ],
+      "observance_id": "obs-polyeuctus-melitene",
+      "source_ids": [
+        "mcp-january-22"
+      ],
+      "review_record_id": "link-polyeuctus-melitene"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "gregory-nyssa",
+      "subject_ids": [
+        "saint-gregory-nyssa"
+      ],
+      "observance_id": "obs-gregory-nyssa",
+      "source_ids": [
+        "mcp-january-23"
+      ],
+      "review_record_id": "link-gregory-nyssa"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "theodosius-cenobiarch",
+      "subject_ids": [
+        "saint-theodosius-cenobiarch"
+      ],
+      "observance_id": "obs-theodosius-cenobiarch",
+      "source_ids": [
+        "mcp-january-24"
+      ],
+      "review_record_id": "link-theodosius-cenobiarch"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "tatiana-rome",
+      "subject_ids": [
+        "saint-tatiana-rome"
+      ],
+      "observance_id": "obs-tatiana-rome",
+      "source_ids": [
+        "mcp-january-25"
+      ],
+      "review_record_id": "link-tatiana-rome"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "hermylus-stratonicus",
+      "subject_ids": [
+        "group-hermylus-stratonicus"
+      ],
+      "observance_id": "obs-hermylus-stratonicus",
+      "source_ids": [
+        "mcp-january-26"
+      ],
+      "review_record_id": "link-hermylus-stratonicus"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "sava-serbian",
+      "subject_ids": [
+        "saint-sava-serbian"
+      ],
+      "observance_id": "obs-sava-serbian",
+      "source_ids": [
+        "mcp-january-27"
+      ],
+      "review_record_id": "link-sava-serbian"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "paul-thebes",
+      "subject_ids": [
+        "saint-paul-thebes"
+      ],
+      "observance_id": "obs-paul-thebes",
+      "source_ids": [
+        "mcp-january-28"
+      ],
+      "review_record_id": "link-paul-thebes"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "peter-chains",
+      "subject_ids": [],
+      "observance_id": "obs-peter-chains",
+      "source_ids": [
+        "mcp-january-29"
+      ],
+      "review_record_id": "link-peter-chains"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "anthony-great",
+      "subject_ids": [
+        "saint-anthony-great"
+      ],
+      "observance_id": "obs-anthony-great",
+      "source_ids": [
+        "mcp-january-30"
+      ],
+      "review_record_id": "link-anthony-great"
+    },
+    {
+      "article_binding_id": "january-library",
+      "article_id": "athanasius-alexandria",
+      "subject_ids": [
+        "saint-athanasius-alexandria"
+      ],
+      "observance_id": "obs-athanasius-alexandria",
+      "source_ids": [
+        "mcp-january-31"
+      ],
+      "review_record_id": "link-athanasius-alexandria"
+    }
+  ],
+  "sources": [
+    {
+      "id": "calendar-january-2027",
+      "kind": "calendar",
+      "title": "Јануар 2027 — преузети календарски редови",
+      "url": "https://www.pravoslavno.rs/kalendar/2027/1",
+      "publisher": "Православно.рс",
+      "original_author": null,
+      "published_on": null,
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-01",
+      "kind": "article",
+      "title": "Свети мученик Бонифатије",
+      "url": "https://mitropolija.com/2025/12/31/sveti-mucenik-bonifatije-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-12-31",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-02",
+      "kind": "article",
+      "title": "Свети Игњатије Богоносац",
+      "url": "https://mitropolija.com/2026/01/01/sveti-ignjatije-bogonosac-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-01",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-03",
+      "kind": "article",
+      "title": "Света мученица Јулијана и шест стотина тридесет мученика с њом",
+      "url": "https://mitropolija.com/2026/01/02/sveta-mucenica-julijana-i-sest-stotina-trideset-mucenika-s-njom-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-02",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-04",
+      "kind": "article",
+      "title": "Света великомученица Анастасија",
+      "url": "https://mitropolija.com/2025/01/03/sveta-velikomucenica-anastasija-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-03",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-05",
+      "kind": "article",
+      "title": "Светих десет мученика критских",
+      "url": "https://mitropolija.com/2024/01/04/svetih-deset-mucenika-kritskih/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2024-01-04",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-06",
+      "kind": "article",
+      "title": "Бадњи дан",
+      "url": "https://mitropolija.com/2025/01/05/badnji-dan-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-05",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-07",
+      "kind": "article",
+      "title": "Рождество Христово – Божић",
+      "url": "https://mitropolija.com/2026/01/06/rozdestvo-hristovo-bozic-8/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-06",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-08",
+      "kind": "article",
+      "title": "Сабор Пресвете Богородице",
+      "url": "https://mitropolija.com/2026/01/07/sabor-presvete-bogorodice-8/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-07",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-09",
+      "kind": "article",
+      "title": "Свети првомученик и архиђакон Стефан",
+      "url": "https://mitropolija.com/2026/01/08/sveti-prvomucenik-i-arhidjakon-stefan-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-08",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-10",
+      "kind": "article",
+      "title": "Светих двадесет хиљада мученика никомидијских",
+      "url": "https://mitropolija.com/2026/01/09/svetih-dvadeset-hiljada-mucenika-nikomidijskih/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-09",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-11",
+      "kind": "article",
+      "title": "Светих четрнаест хиљада младенаца витлејемских",
+      "url": "https://mitropolija.com/2026/01/10/svetih-cetrnaest-hiljada-mladenaca-vitlejemskih-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-10",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-12",
+      "kind": "article",
+      "title": "Света мученица Анисија",
+      "url": "https://mitropolija.com/2026/01/11/sveta-mucenica-anisija-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-11",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-13",
+      "kind": "article",
+      "title": "Преподобна Меланија Римљанка",
+      "url": "https://mitropolija.com/2025/01/13/prepodobna-melanija-rimljanka-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-13",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-14",
+      "kind": "article",
+      "title": "Обрезање Господа и Бога и Спаса нашега Исуса Христа",
+      "url": "https://mitropolija.com/2026/01/13/obrezanje-gospoda-i-boga-i-spasa-nasega-isusa-hrista-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-13",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-15",
+      "kind": "article",
+      "title": "Преподобни Серафим Саровски",
+      "url": "https://mitropolija.com/2026/01/14/prepodobni-serafim-sarovski-8/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-14",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-16",
+      "kind": "article",
+      "title": "Свети пророк Малахија; Свети мученик Гордије; Света Геновева",
+      "url": "https://mitropolija.com/2026/01/15/sveti-prorok-malahija-sveti-mucenik-gordije-sveta-genoveva/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-15",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-17",
+      "kind": "article",
+      "title": "Сабор светих седамдесет апостола",
+      "url": "https://mitropolija.com/2026/01/16/sabor-svetih-sedamdeset-apostola-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-16",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-18",
+      "kind": "article",
+      "title": "Крстовдан",
+      "url": "https://mitropolija.com/2026/01/17/krstovdan-7/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-17",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-19",
+      "kind": "article",
+      "title": "Cвето Богојављење Господа и Бога и Спаситеља нашега Исуса Христа",
+      "url": "https://mitropolija.com/2026/01/18/cveto-bogojavljenje-gospoda-i-boga-i-spasitelja-nasega-isusa-hrista/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-18",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-20",
+      "kind": "article",
+      "title": "Сабор Светог Јована Крститеља – Јовањдан",
+      "url": "https://mitropolija.com/2026/01/19/sabor-svetog-jovana-krstitelja-jovanjdan-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-19",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-21",
+      "kind": "article",
+      "title": "Свети мученици Јулијан и Василиса",
+      "url": "https://mitropolija.com/2026/01/20/sveti-mucenici-julijan-i-vasilisa/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-20",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-22",
+      "kind": "article",
+      "title": "Свети мученик Полиевкт",
+      "url": "https://mitropolija.com/2026/01/21/sveti-mucenik-polievkt/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-21",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-23",
+      "kind": "article",
+      "title": "Свети Григорије Ниски",
+      "url": "https://mitropolija.com/2026/01/23/sveti-grigorije-niski-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-23",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-24",
+      "kind": "article",
+      "title": "Преподобни Теодосије Велики",
+      "url": "https://mitropolija.com/2026/01/23/prepodobni-teodosije-veliki-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-23",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-25",
+      "kind": "article",
+      "title": "Света мученица Татијана",
+      "url": "https://mitropolija.com/2026/01/24/sveta-mucenica-tatijana-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-24",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-26",
+      "kind": "article",
+      "title": "Свети мученици Ермил и Стратоник",
+      "url": "https://mitropolija.com/2026/01/25/sveti-mucenici-ermil-i-stratonik-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-25",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-27",
+      "kind": "article",
+      "title": "Свети Сава, први архиепископ српски",
+      "url": "https://mitropolija.com/2026/01/26/sveti-sava-prvi-arhiepiskop-srpski/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-26",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-28",
+      "kind": "article",
+      "title": "Преподобни Павле Тивејски",
+      "url": "https://mitropolija.com/2026/01/27/prepodobni-pavle-tivejski-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-27",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-29",
+      "kind": "article",
+      "title": "Часне вериге Светог апостола Петра",
+      "url": "https://mitropolija.com/2026/01/28/casne-verige-svetog-apostola-petra-7/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-28",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-30",
+      "kind": "article",
+      "title": "Преподобни Антоније Велики",
+      "url": "https://mitropolija.com/2025/01/29/prepodobni-antonije-veliki-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-29",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-31",
+      "kind": "article",
+      "title": "Свети Атанасије Велики",
+      "url": "https://mitropolija.com/2026/01/30/sveti-atanasije-veliki-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-30",
+      "reviewed_on": "2026-12-04"
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-01-01",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-01",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети мученик Бонифатије",
+            "sr-Latn": "Sveti mučenik Bonifatije"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети мученик Бонифатије",
+                "sr-Latn": "Sveti mučenik Bonifatije"
+              },
+              "subject_ids": [
+                "saint-boniface-tarsus"
+              ],
+              "observance_id": "obs-boniface-tarsus",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-01"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "boniface-tarsus",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-02",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-02",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети Игњатије Богоносац; Свети Јован Кронштатски; Свети Данило Други, архипископ српски (Претпразништво Рождества)",
+            "sr-Latn": "Sveti Ignjatije Bogonosac; Sveti Jovan Kronštatski; Sveti Danilo Drugi, arhipiskop srpski (Pretprazništvo Roždestva)"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети Игњатије Богоносац",
+                "sr-Latn": "Sveti Ignjatije Bogonosac"
+              },
+              "subject_ids": [
+                "saint-ignatius-godbearer"
+              ],
+              "observance_id": "obs-ignatius-godbearer",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Јован Кронштатски",
+                "sr-Latn": "Sveti Jovan Kronštatski"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Данило Други, архипископ српски (Претпразништво Рождества)",
+                "sr-Latn": "Sveti Danilo Drugi, arhipiskop srpski (Pretprazništvo Roždestva)"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-02"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "ignatius-godbearer",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-03",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-03",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Недеља 31. по Духовима - Светих Отаца Света мученица Јулијана; Свети Петар Кијевски – Оци (Патерице)",
+            "sr-Latn": "Nedelja 31. po Duhovima - Svetih Otaca Sveta mučenica Julijana; Sveti Petar Kijevski – Oci (Paterice)"
+          },
+          "entries": [
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Недеља 31. по Духовима - Светих Отаца",
+                "sr-Latn": "Nedelja 31. po Duhovima - Svetih Otaca"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Света мученица Јулијана",
+                "sr-Latn": "Sveta mučenica Julijana"
+              },
+              "subject_ids": [
+                "saint-juliana-nicomedia"
+              ],
+              "observance_id": "obs-juliana-nicomedia",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Петар Кијевски – Оци (Патерице)",
+                "sr-Latn": "Sveti Petar Kijevski – Oci (Paterice)"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-03"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 1,
+        "article_binding_id": "january-library",
+        "article_id": "juliana-nicomedia",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-04",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-04",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Света великомученица Анастасија",
+            "sr-Latn": "Sveta velikomučenica Anastasija"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Света великомученица Анастасија",
+                "sr-Latn": "Sveta velikomučenica Anastasija"
+              },
+              "subject_ids": [
+                "saint-anastasia-sirmium"
+              ],
+              "observance_id": "obs-anastasia-sirmium",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-04"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "anastasia-sirmium",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-05",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-05",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Светих 10 мученика Критских; Преподобни Наум Охридски – Туциндан",
+            "sr-Latn": "Svetih 10 mučenika Kritskih; Prepodobni Naum Ohridski – Tucindan"
+          },
+          "entries": [
+            {
+              "kind": "group",
+              "label": {
+                "sr-Cyrl": "Светих 10 мученика Критских",
+                "sr-Latn": "Svetih 10 mučenika Kritskih"
+              },
+              "subject_ids": [
+                "group-ten-martyrs-crete"
+              ],
+              "observance_id": "obs-ten-martyrs-crete",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Преподобни Наум Охридски – Туциндан",
+                "sr-Latn": "Prepodobni Naum Ohridski – Tucindan"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-05"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "ten-martyrs-crete",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-06",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-06",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Света преподобномученица Евгенија – ☞ Бадњи дан",
+            "sr-Latn": "Sveta prepodobnomučenica Evgenija – ☞ Badnji dan"
+          },
+          "entries": [
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Света преподобномученица Евгенија – ☞ Бадњи дан",
+                "sr-Latn": "Sveta prepodobnomučenica Evgenija – ☞ Badnji dan"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "feast",
+              "label": {
+                "sr-Cyrl": "Бадњи дан",
+                "sr-Latn": "Badnji dan"
+              },
+              "subject_ids": [],
+              "observance_id": "obs-nativity-eve",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": 1,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-06"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 1,
+        "article_binding_id": "january-library",
+        "article_id": "nativity-eve",
+        "selection_basis": "explicit_prominent_feast"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-07",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-07",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Рождество Христово – Божић",
+            "sr-Latn": "Roždestvo Hristovo – Božić"
+          },
+          "entries": [
+            {
+              "kind": "feast",
+              "label": {
+                "sr-Cyrl": "Рождество Христово – Божић",
+                "sr-Latn": "Roždestvo Hristovo – Božić"
+              },
+              "subject_ids": [],
+              "observance_id": "obs-nativity-christ",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": 0,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-07"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "nativity-christ",
+        "selection_basis": "explicit_prominent_feast"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-08",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-08",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Сабор Пресвете Богородице",
+            "sr-Latn": "Sabor Presvete Bogorodice"
+          },
+          "entries": [
+            {
+              "kind": "feast",
+              "label": {
+                "sr-Cyrl": "Сабор Пресвете Богородице",
+                "sr-Latn": "Sabor Presvete Bogorodice"
+              },
+              "subject_ids": [],
+              "observance_id": "obs-theotokos-synaxis",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": 0,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-08"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "theotokos-synaxis",
+        "selection_basis": "explicit_prominent_feast"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-09",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-09",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети првомученик и архиђакон Стефан",
+            "sr-Latn": "Sveti prvomučenik i arhiđakon Stefan"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети првомученик и архиђакон Стефан",
+                "sr-Latn": "Sveti prvomučenik i arhiđakon Stefan"
+              },
+              "subject_ids": [
+                "saint-stephen-protomartyr"
+              ],
+              "observance_id": "obs-stephen-protomartyr",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-09"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "stephen-protomartyr",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-10",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-10",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Недеља 32. по Духовима - Светих Богоотаца Светих 20.000 мученика Никомидијских",
+            "sr-Latn": "Nedelja 32. po Duhovima - Svetih Bogootaca Svetih 20.000 mučenika Nikomidijskih"
+          },
+          "entries": [
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Недеља 32. по Духовима - Светих Богоотаца",
+                "sr-Latn": "Nedelja 32. po Duhovima - Svetih Bogootaca"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "group",
+              "label": {
+                "sr-Cyrl": "Светих 20.000 мученика Никомидијских",
+                "sr-Latn": "Svetih 20.000 mučenika Nikomidijskih"
+              },
+              "subject_ids": [
+                "group-martyrs-nicomedia-twenty-thousand"
+              ],
+              "observance_id": "obs-martyrs-nicomedia-twenty-thousand",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-10"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 1,
+        "article_binding_id": "january-library",
+        "article_id": "martyrs-nicomedia-twenty-thousand",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-11",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-11",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Светих 14.000 младенаца Витлејемских",
+            "sr-Latn": "Svetih 14.000 mladenaca Vitlejemskih"
+          },
+          "entries": [
+            {
+              "kind": "group",
+              "label": {
+                "sr-Cyrl": "Светих 14.000 младенаца Витлејемских",
+                "sr-Latn": "Svetih 14.000 mladenaca Vitlejemskih"
+              },
+              "subject_ids": [
+                "group-holy-innocents-bethlehem"
+              ],
+              "observance_id": "obs-holy-innocents-bethlehem",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-11"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "holy-innocents-bethlehem",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-12",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-12",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Света мученица Анисија; Преподобна Теодора Цариградска",
+            "sr-Latn": "Sveta mučenica Anisija; Prepodobna Teodora Carigradska"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Света мученица Анисија",
+                "sr-Latn": "Sveta mučenica Anisija"
+              },
+              "subject_ids": [
+                "saint-anysia-thessalonica"
+              ],
+              "observance_id": "obs-anysia-thessalonica",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Преподобна Теодора Цариградска",
+                "sr-Latn": "Prepodobna Teodora Carigradska"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-12"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "anysia-thessalonica",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-13",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-13",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Преподобна Меланија; Свети Доситеј Загребачки Исповедник; (Оданије Рождества)",
+            "sr-Latn": "Prepodobna Melanija; Sveti Dositej Zagrebački Ispovednik; (Odanije Roždestva)"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Преподобна Меланија",
+                "sr-Latn": "Prepodobna Melanija"
+              },
+              "subject_ids": [
+                "saint-melania-younger"
+              ],
+              "observance_id": "obs-melania-younger",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Доситеј Загребачки Исповедник",
+                "sr-Latn": "Sveti Dositej Zagrebački Ispovednik"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "(Оданије Рождества)",
+                "sr-Latn": "(Odanije Roždestva)"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-13"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "melania-younger",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-14",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-14",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "ЈАНУАР – Нова година – Обрезање Господње; Свети Василије Велики",
+            "sr-Latn": "JANUAR – Nova godina – Obrezanje Gospodnje; Sveti Vasilije Veliki"
+          },
+          "entries": [
+            {
+              "kind": "feast",
+              "label": {
+                "sr-Cyrl": "ЈАНУАР – Нова година – Обрезање Господње",
+                "sr-Latn": "JANUAR – Nova godina – Obrezanje Gospodnje"
+              },
+              "subject_ids": [],
+              "observance_id": "obs-circumcision-christ",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Василије Велики",
+                "sr-Latn": "Sveti Vasilije Veliki"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": 0,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-14"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "circumcision-christ",
+        "selection_basis": "explicit_prominent_feast"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-15",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-15",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Преподобни Серафим Саровски; Свети Силвестар (Претпразништво Богојављења)",
+            "sr-Latn": "Prepodobni Serafim Sarovski; Sveti Silvestar (Pretprazništvo Bogojavljenja)"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Преподобни Серафим Саровски",
+                "sr-Latn": "Prepodobni Serafim Sarovski"
+              },
+              "subject_ids": [
+                "saint-seraphim-sarov"
+              ],
+              "observance_id": "obs-seraphim-sarov",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Силвестар (Претпразништво Богојављења)",
+                "sr-Latn": "Sveti Silvestar (Pretprazništvo Bogojavljenja)"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-15"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "seraphim-sarov",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-16",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-16",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети пророк Малахија; Свети мученик Гордије",
+            "sr-Latn": "Sveti prorok Malahija; Sveti mučenik Gordije"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети пророк Малахија",
+                "sr-Latn": "Sveti prorok Malahija"
+              },
+              "subject_ids": [
+                "saint-malachi-prophet"
+              ],
+              "observance_id": "obs-malachi-prophet",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети мученик Гордије",
+                "sr-Latn": "Sveti mučenik Gordije"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-16"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "malachi-prophet",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-17",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-17",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Недеља 33. по Духовима - пред Богојављање Сабор 70 светих апостола; Свети Јевстатије српски",
+            "sr-Latn": "Nedelja 33. po Duhovima - pred Bogojavljanje Sabor 70 svetih apostola; Sveti Jevstatije srpski"
+          },
+          "entries": [
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Недеља 33. по Духовима - пред Богојављање",
+                "sr-Latn": "Nedelja 33. po Duhovima - pred Bogojavljanje"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "group",
+              "label": {
+                "sr-Cyrl": "Сабор 70 светих апостола",
+                "sr-Latn": "Sabor 70 svetih apostola"
+              },
+              "subject_ids": [
+                "group-seventy-apostles-synaxis"
+              ],
+              "observance_id": "obs-seventy-apostles-synaxis",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Јевстатије српски",
+                "sr-Latn": "Sveti Jevstatije srpski"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-17"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 1,
+        "article_binding_id": "january-library",
+        "article_id": "seventy-apostles-synaxis",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-18",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-18",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети Теопемт и Теона – Крстовдан",
+            "sr-Latn": "Sveti Teopemt i Teona – Krstovdan"
+          },
+          "entries": [
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Теопемт и Теона – Крстовдан",
+                "sr-Latn": "Sveti Teopemt i Teona – Krstovdan"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "feast",
+              "label": {
+                "sr-Cyrl": "Крстовдан — навечерје Богојављења",
+                "sr-Latn": "Krstovdan — navečerje Bogojavljenja"
+              },
+              "subject_ids": [],
+              "observance_id": "obs-theophany-eve",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": 1,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-18"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 1,
+        "article_binding_id": "january-library",
+        "article_id": "theophany-eve",
+        "selection_basis": "explicit_prominent_feast"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-19",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-19",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Богојављење",
+            "sr-Latn": "Bogojavljenje"
+          },
+          "entries": [
+            {
+              "kind": "feast",
+              "label": {
+                "sr-Cyrl": "Богојављење",
+                "sr-Latn": "Bogojavljenje"
+              },
+              "subject_ids": [],
+              "observance_id": "obs-theophany",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": 0,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-19"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "theophany",
+        "selection_basis": "explicit_prominent_feast"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-20",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-20",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Сабор светог Јована Крститеља – Јовањдан",
+            "sr-Latn": "Sabor svetog Jovana Krstitelja – Jovanjdan"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Сабор светог Јована Крститеља – Јовањдан",
+                "sr-Latn": "Sabor svetog Jovana Krstitelja – Jovanjdan"
+              },
+              "subject_ids": [
+                "saint-john-baptist"
+              ],
+              "observance_id": "obs-john-baptist-synaxis",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-20"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "john-baptist-synaxis",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-21",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-21",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети мученик Јулијан и Василиса; Преподобни Георгије Хозевит; свети Григорије Охридски",
+            "sr-Latn": "Sveti mučenik Julijan i Vasilisa; Prepodobni Georgije Hozevit; sveti Grigorije Ohridski"
+          },
+          "entries": [
+            {
+              "kind": "group",
+              "label": {
+                "sr-Cyrl": "Свети мученик Јулијан и Василиса",
+                "sr-Latn": "Sveti mučenik Julijan i Vasilisa"
+              },
+              "subject_ids": [
+                "group-julian-basilissa-egypt"
+              ],
+              "observance_id": "obs-julian-basilissa-egypt",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Преподобни Георгије Хозевит",
+                "sr-Latn": "Prepodobni Georgije Hozevit"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "свети Григорије Охридски",
+                "sr-Latn": "sveti Grigorije Ohridski"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-21"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "julian-basilissa-egypt",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-22",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-22",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети мученик Полиевкт; Свети Филип Московски",
+            "sr-Latn": "Sveti mučenik Polievkt; Sveti Filip Moskovski"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети мученик Полиевкт",
+                "sr-Latn": "Sveti mučenik Polievkt"
+              },
+              "subject_ids": [
+                "saint-polyeuctus-melitene"
+              ],
+              "observance_id": "obs-polyeuctus-melitene",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Филип Московски",
+                "sr-Latn": "Sveti Filip Moskovski"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-22"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "polyeuctus-melitene",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-23",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-23",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети Григорије Ниски; Преподобни Дометијан Митилински",
+            "sr-Latn": "Sveti Grigorije Niski; Prepodobni Dometijan Mitilinski"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети Григорије Ниски",
+                "sr-Latn": "Sveti Grigorije Niski"
+              },
+              "subject_ids": [
+                "saint-gregory-nyssa"
+              ],
+              "observance_id": "obs-gregory-nyssa",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Преподобни Дометијан Митилински",
+                "sr-Latn": "Prepodobni Dometijan Mitilinski"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-23"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "gregory-nyssa",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-24",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-24",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Недеља 34. по Духовима - по Богојављању Преподобни Теодосије Велики; Преподобни Михаило",
+            "sr-Latn": "Nedelja 34. po Duhovima - po Bogojavljanju Prepodobni Teodosije Veliki; Prepodobni Mihailo"
+          },
+          "entries": [
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Недеља 34. по Духовима - по Богојављању",
+                "sr-Latn": "Nedelja 34. po Duhovima - po Bogojavljanju"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Преподобни Теодосије Велики",
+                "sr-Latn": "Prepodobni Teodosije Veliki"
+              },
+              "subject_ids": [
+                "saint-theodosius-cenobiarch"
+              ],
+              "observance_id": "obs-theodosius-cenobiarch",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Преподобни Михаило",
+                "sr-Latn": "Prepodobni Mihailo"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-24"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 1,
+        "article_binding_id": "january-library",
+        "article_id": "theodosius-cenobiarch",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-25",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-25",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Света мученица Татијана; Икона Млекопитатељница",
+            "sr-Latn": "Sveta mučenica Tatijana; Ikona Mlekopitateljnica"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Света мученица Татијана",
+                "sr-Latn": "Sveta mučenica Tatijana"
+              },
+              "subject_ids": [
+                "saint-tatiana-rome"
+              ],
+              "observance_id": "obs-tatiana-rome",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Икона Млекопитатељница",
+                "sr-Latn": "Ikona Mlekopitateljnica"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-25"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "tatiana-rome",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-26",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-26",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети мученици Ермил и Стратоник; (Оданије Богојављења)",
+            "sr-Latn": "Sveti mučenici Ermil i Stratonik; (Odanije Bogojavljenja)"
+          },
+          "entries": [
+            {
+              "kind": "group",
+              "label": {
+                "sr-Cyrl": "Свети мученици Ермил и Стратоник",
+                "sr-Latn": "Sveti mučenici Ermil i Stratonik"
+              },
+              "subject_ids": [
+                "group-hermylus-stratonicus"
+              ],
+              "observance_id": "obs-hermylus-stratonicus",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "(Оданије Богојављења)",
+                "sr-Latn": "(Odanije Bogojavljenja)"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-26"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "hermylus-stratonicus",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-27",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-27",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Свети Сава, први архиепископ српски – Савиндан; Света Нина Грузијска",
+            "sr-Latn": "Sveti Sava, prvi arhiepiskop srpski – Savindan; Sveta Nina Gruzijska"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети Сава, први архиепископ српски – Савиндан",
+                "sr-Latn": "Sveti Sava, prvi arhiepiskop srpski – Savindan"
+              },
+              "subject_ids": [
+                "saint-sava-serbian"
+              ],
+              "observance_id": "obs-sava-serbian",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Света Нина Грузијска",
+                "sr-Latn": "Sveta Nina Gruzijska"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-27"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "sava-serbian",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-28",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-28",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Преподобни Павле; преподобни Гаврило Лесновски",
+            "sr-Latn": "Prepodobni Pavle; prepodobni Gavrilo Lesnovski"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Преподобни Павле",
+                "sr-Latn": "Prepodobni Pavle"
+              },
+              "subject_ids": [
+                "saint-paul-thebes"
+              ],
+              "observance_id": "obs-paul-thebes",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "преподобни Гаврило Лесновски",
+                "sr-Latn": "prepodobni Gavrilo Lesnovski"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-28"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "paul-thebes",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-29",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-29",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Часне вериге Светог апостола Петра; Преподобни Ромило Раванички",
+            "sr-Latn": "Časne verige Svetog apostola Petra; Prepodobni Romilo Ravanički"
+          },
+          "entries": [
+            {
+              "kind": "feast",
+              "label": {
+                "sr-Cyrl": "Часне вериге Светог апостола Петра",
+                "sr-Latn": "Časne verige Svetog apostola Petra"
+              },
+              "subject_ids": [],
+              "observance_id": "obs-peter-chains",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Преподобни Ромило Раванички",
+                "sr-Latn": "Prepodobni Romilo Ravanički"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": 0,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-29"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "peter-chains",
+        "selection_basis": "explicit_prominent_feast"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-30",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-30",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Преподобни Антоније Велики",
+            "sr-Latn": "Prepodobni Antonije Veliki"
+          },
+          "entries": [
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Преподобни Антоније Велики",
+                "sr-Latn": "Prepodobni Antonije Veliki"
+              },
+              "subject_ids": [
+                "saint-anthony-great"
+              ],
+              "observance_id": "obs-anthony-great",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-30"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 0,
+        "article_binding_id": "january-library",
+        "article_id": "anthony-great",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-01-31",
+      "review_status": "reviewed",
+      "review_record_id": "day-2027-01-31",
+      "list_state": "partial",
+      "variants": [
+        {
+          "id": "source-list",
+          "source_ids": [
+            "calendar-january-2027"
+          ],
+          "original_listing": {
+            "sr-Cyrl": "Недеља 35. по Духовима Свети Атанасије Велики; Свети Максим архиепископ српски",
+            "sr-Latn": "Nedelja 35. po Duhovima Sveti Atanasije Veliki; Sveti Maksim arhiepiskop srpski"
+          },
+          "entries": [
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Недеља 35. по Духовима",
+                "sr-Latn": "Nedelja 35. po Duhovima"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "saint",
+              "label": {
+                "sr-Cyrl": "Свети Атанасије Велики",
+                "sr-Latn": "Sveti Atanasije Veliki"
+              },
+              "subject_ids": [
+                "saint-athanasius-alexandria"
+              ],
+              "observance_id": "obs-athanasius-alexandria",
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            },
+            {
+              "kind": "calendar_note",
+              "label": {
+                "sr-Cyrl": "Свети Максим архиепископ српски",
+                "sr-Latn": "Sveti Maksim arhiepiskop srpski"
+              },
+              "subject_ids": [],
+              "observance_id": null,
+              "source_ids": [
+                "calendar-january-2027"
+              ]
+            }
+          ]
+        }
+      ],
+      "selected_variant_id": "source-list",
+      "selection_evidence": {
+        "explicit_prominent_entry": null,
+        "order_verified": true,
+        "review_record_id": "day-2027-01-31"
+      },
+      "primary_article": {
+        "variant_id": "source-list",
+        "entry_index": 1,
+        "article_binding_id": "january-library",
+        "article_id": "athanasius-alexandria",
+        "selection_basis": "first_listed_saint_or_group"
+      },
+      "unavailable_reason": null
+    },
+    {
+      "date": "2027-02-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-02-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-03-31",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-04-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-05-31",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-06-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-07-31",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-08-31",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-09-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-10-31",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-11-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-01",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-02",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-03",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-04",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-05",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-06",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-07",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-08",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-09",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-10",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-11",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-12",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-13",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-14",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-15",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-16",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-17",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-18",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-19",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-20",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-21",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-22",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-23",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-24",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-25",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-26",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-27",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-28",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-29",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-30",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    },
+    {
+      "date": "2027-12-31",
+      "review_status": "pending",
+      "review_record_id": null,
+      "list_state": "unknown",
+      "variants": [],
+      "selected_variant_id": null,
+      "selection_evidence": null,
+      "primary_article": null,
+      "unavailable_reason": "unreviewed_day"
+    }
+  ]
+}

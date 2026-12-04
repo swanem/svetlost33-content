@@ -1,0 +1,21 @@
+{
+  "schema_version": "svetlost33-module-manifest-2",
+  "module_id": "saints-library-v2",
+  "module_type": "library",
+  "version": "2026.12.4",
+  "revision": 1,
+  "key_id": "svetlost33-content-2026-key-1",
+  "capabilities": [
+    "saints-library-v2"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "data/saints-library-v2.json",
+      "bytes": 92835,
+      "sha256": "c1b3bc48dcef72a48d5bdc9674eb2eaf2edbfea34e72e86980e98816715d884a",
+      "content_type": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}

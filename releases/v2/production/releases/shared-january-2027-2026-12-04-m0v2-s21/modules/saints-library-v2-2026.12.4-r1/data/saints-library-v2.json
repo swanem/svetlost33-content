@@ -1,0 +1,1167 @@
+{
+  "schema_version": "svetlost33-saints-library-2",
+  "version": "2026.12.4",
+  "revision": 1,
+  "approval_id": "user-january-2026-12-04",
+  "review_status": "approved",
+  "authorship": {
+    "kind": "editorial_summary",
+    "assistance": "ai",
+    "attribution": {
+      "sr-Cyrl": "Уреднички сажетак уз помоћ AI",
+      "sr-Latn": "Urednički sažetak uz pomoć AI"
+    },
+    "clerical_review": null
+  },
+  "sources": [
+    {
+      "id": "mcp-january-01",
+      "kind": "article",
+      "title": "Свети мученик Бонифатије",
+      "url": "https://mitropolija.com/2025/12/31/sveti-mucenik-bonifatije-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-12-31",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-02",
+      "kind": "article",
+      "title": "Свети Игњатије Богоносац",
+      "url": "https://mitropolija.com/2026/01/01/sveti-ignjatije-bogonosac-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-01",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-03",
+      "kind": "article",
+      "title": "Света мученица Јулијана и шест стотина тридесет мученика с њом",
+      "url": "https://mitropolija.com/2026/01/02/sveta-mucenica-julijana-i-sest-stotina-trideset-mucenika-s-njom-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-02",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-04",
+      "kind": "article",
+      "title": "Света великомученица Анастасија",
+      "url": "https://mitropolija.com/2025/01/03/sveta-velikomucenica-anastasija-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-03",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-05",
+      "kind": "article",
+      "title": "Светих десет мученика критских",
+      "url": "https://mitropolija.com/2024/01/04/svetih-deset-mucenika-kritskih/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2024-01-04",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-06",
+      "kind": "article",
+      "title": "Бадњи дан",
+      "url": "https://mitropolija.com/2025/01/05/badnji-dan-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-05",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-07",
+      "kind": "article",
+      "title": "Рождество Христово – Божић",
+      "url": "https://mitropolija.com/2026/01/06/rozdestvo-hristovo-bozic-8/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-06",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-08",
+      "kind": "article",
+      "title": "Сабор Пресвете Богородице",
+      "url": "https://mitropolija.com/2026/01/07/sabor-presvete-bogorodice-8/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-07",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-09",
+      "kind": "article",
+      "title": "Свети првомученик и архиђакон Стефан",
+      "url": "https://mitropolija.com/2026/01/08/sveti-prvomucenik-i-arhidjakon-stefan-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-08",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-10",
+      "kind": "article",
+      "title": "Светих двадесет хиљада мученика никомидијских",
+      "url": "https://mitropolija.com/2026/01/09/svetih-dvadeset-hiljada-mucenika-nikomidijskih/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-09",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-11",
+      "kind": "article",
+      "title": "Светих четрнаест хиљада младенаца витлејемских",
+      "url": "https://mitropolija.com/2026/01/10/svetih-cetrnaest-hiljada-mladenaca-vitlejemskih-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-10",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-12",
+      "kind": "article",
+      "title": "Света мученица Анисија",
+      "url": "https://mitropolija.com/2026/01/11/sveta-mucenica-anisija-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-11",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-13",
+      "kind": "article",
+      "title": "Преподобна Меланија Римљанка",
+      "url": "https://mitropolija.com/2025/01/13/prepodobna-melanija-rimljanka-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-13",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-14",
+      "kind": "article",
+      "title": "Обрезање Господа и Бога и Спаса нашега Исуса Христа",
+      "url": "https://mitropolija.com/2026/01/13/obrezanje-gospoda-i-boga-i-spasa-nasega-isusa-hrista-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-13",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-15",
+      "kind": "article",
+      "title": "Преподобни Серафим Саровски",
+      "url": "https://mitropolija.com/2026/01/14/prepodobni-serafim-sarovski-8/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-14",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-16",
+      "kind": "article",
+      "title": "Свети пророк Малахија; Свети мученик Гордије; Света Геновева",
+      "url": "https://mitropolija.com/2026/01/15/sveti-prorok-malahija-sveti-mucenik-gordije-sveta-genoveva/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-15",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-17",
+      "kind": "article",
+      "title": "Сабор светих седамдесет апостола",
+      "url": "https://mitropolija.com/2026/01/16/sabor-svetih-sedamdeset-apostola-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-16",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-18",
+      "kind": "article",
+      "title": "Крстовдан",
+      "url": "https://mitropolija.com/2026/01/17/krstovdan-7/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-17",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-19",
+      "kind": "article",
+      "title": "Cвето Богојављење Господа и Бога и Спаситеља нашега Исуса Христа",
+      "url": "https://mitropolija.com/2026/01/18/cveto-bogojavljenje-gospoda-i-boga-i-spasitelja-nasega-isusa-hrista/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-18",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-20",
+      "kind": "article",
+      "title": "Сабор Светог Јована Крститеља – Јовањдан",
+      "url": "https://mitropolija.com/2026/01/19/sabor-svetog-jovana-krstitelja-jovanjdan-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-19",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-21",
+      "kind": "article",
+      "title": "Свети мученици Јулијан и Василиса",
+      "url": "https://mitropolija.com/2026/01/20/sveti-mucenici-julijan-i-vasilisa/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-20",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-22",
+      "kind": "article",
+      "title": "Свети мученик Полиевкт",
+      "url": "https://mitropolija.com/2026/01/21/sveti-mucenik-polievkt/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-21",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-23",
+      "kind": "article",
+      "title": "Свети Григорије Ниски",
+      "url": "https://mitropolija.com/2026/01/23/sveti-grigorije-niski-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-23",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-24",
+      "kind": "article",
+      "title": "Преподобни Теодосије Велики",
+      "url": "https://mitropolija.com/2026/01/23/prepodobni-teodosije-veliki-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-23",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-25",
+      "kind": "article",
+      "title": "Света мученица Татијана",
+      "url": "https://mitropolija.com/2026/01/24/sveta-mucenica-tatijana-2/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-24",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-26",
+      "kind": "article",
+      "title": "Свети мученици Ермил и Стратоник",
+      "url": "https://mitropolija.com/2026/01/25/sveti-mucenici-ermil-i-stratonik-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-25",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-27",
+      "kind": "article",
+      "title": "Свети Сава, први архиепископ српски",
+      "url": "https://mitropolija.com/2026/01/26/sveti-sava-prvi-arhiepiskop-srpski/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-26",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-28",
+      "kind": "article",
+      "title": "Преподобни Павле Тивејски",
+      "url": "https://mitropolija.com/2026/01/27/prepodobni-pavle-tivejski-3/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-27",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-29",
+      "kind": "article",
+      "title": "Часне вериге Светог апостола Петра",
+      "url": "https://mitropolija.com/2026/01/28/casne-verige-svetog-apostola-petra-7/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-28",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-30",
+      "kind": "article",
+      "title": "Преподобни Антоније Велики",
+      "url": "https://mitropolija.com/2025/01/29/prepodobni-antonije-veliki-4/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2025-01-29",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "id": "mcp-january-31",
+      "kind": "article",
+      "title": "Свети Атанасије Велики",
+      "url": "https://mitropolija.com/2026/01/30/sveti-atanasije-veliki-6/",
+      "publisher": "Православна Митрополија црногорско-приморска (СПЦ)",
+      "original_author": null,
+      "published_on": "2026-01-30",
+      "reviewed_on": "2026-12-04"
+    }
+  ],
+  "articles": [
+    {
+      "id": "boniface-tarsus",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-01"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети мученик Бонифатије",
+          "intro": "Бонифатије је у црквеном предању запамћен као човек чији је живот промењен сусретом са хришћанским мученицима. Његов спомен говори о покајању које постаје видљиво у поступцима.",
+          "body": [
+            "Према житију, живео је у Риму и служио богатој Аглаиди. На њену жељу отпутовао је у Азију по мошти мученика. У Тарсу је затекао хришћане изложене прогону. Њихова постојаност подстакла га је да преиспита сопствени живот и јавно исповеди веру у Христа. Због тог исповедања и сам је пострадао. Његово тело пренето је у Рим, где га је Аглаида примила са поштовањем. Предање затим описује и њено покајање и помагање сиромашнима."
+          ],
+          "takeaway": "Човекову будућност не одређују само његове раније грешке; промена тражи искрен одговор и дело."
+        },
+        "sr-Latn": {
+          "title": "Sveti mučenik Bonifatije",
+          "intro": "Bonifatije je u crkvenom predanju zapamćen kao čovek čiji je život promenjen susretom sa hrišćanskim mučenicima. Njegov spomen govori o pokajanju koje postaje vidljivo u postupcima.",
+          "body": [
+            "Prema žitiju, živeo je u Rimu i služio bogatoj Aglaidi. Na njenu želju otputovao je u Aziju po mošti mučenika. U Tarsu je zatekao hrišćane izložene progonu. Njihova postojanost podstakla ga je da preispita sopstveni život i javno ispovedi veru u Hrista. Zbog tog ispovedanja i sam je postradao. Njegovo telo preneto je u Rim, gde ga je Aglaida primila sa poštovanjem. Predanje zatim opisuje i njeno pokajanje i pomaganje siromašnima."
+          ],
+          "takeaway": "Čovekovu budućnost ne određuju samo njegove ranije greške; promena traži iskren odgovor i delo."
+        }
+      }
+    },
+    {
+      "id": "ignatius-godbearer",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-02"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети Игњатије Богоносац",
+          "intro": "Свети Игњатије био је епископ Антиохије и један од раних хришћанских мученика. Црква га памти као пастира који је веру сведочио и поучавањем и сопственим страдањем.",
+          "body": [
+            "Житије га повезује са апостолским временом и нарочито истиче његову бригу за црквену заједницу. Надимак Богоносац тумачи се кроз његову усмереност ка Христу. У време римског цара Трајана, Игњатије није пристао да своју веру замени поклоњењем незнабожачким боговима. Осуђен је на страдање и одведен у Рим. Његова истрајност у предању није одвојена од љубави према Цркви: као епископ није бринуо само о себи, него и о онима које је водио."
+          ],
+          "takeaway": "Одговорност за друге и верност уверењу могу да остану заједно и у тешким околностима."
+        },
+        "sr-Latn": {
+          "title": "Sveti Ignjatije Bogonosac",
+          "intro": "Sveti Ignjatije bio je episkop Antiohije i jedan od ranih hrišćanskih mučenika. Crkva ga pamti kao pastira koji je veru svedočio i poučavanjem i sopstvenim stradanjem.",
+          "body": [
+            "Žitije ga povezuje sa apostolskim vremenom i naročito ističe njegovu brigu za crkvenu zajednicu. Nadimak Bogonosac tumači se kroz njegovu usmerenost ka Hristu. U vreme rimskog cara Trajana, Ignjatije nije pristao da svoju veru zameni poklonjenjem neznabožačkim bogovima. Osuđen je na stradanje i odveden u Rim. Njegova istrajnost u predanju nije odvojena od ljubavi prema Crkvi: kao episkop nije brinuo samo o sebi, nego i o onima koje je vodio."
+          ],
+          "takeaway": "Odgovornost za druge i vernost uverenju mogu da ostanu zajedno i u teškim okolnostima."
+        }
+      }
+    },
+    {
+      "id": "juliana-nicomedia",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-03"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Света мученица Јулијана",
+          "intro": "Јулијана Никомидијска поштује се као мученица која је истрајала у хришћанској вери упркос притиску породице и власти. Њено житије ставља у средиште слободу савести и верност Христу.",
+          "body": [
+            "Према предању, рођена је у незнабожачкој породици, а веру је прихватила слушајући јеванђелску проповед. Одбила је брак са Елевсијем јер није желела заједницу у којој би била принуђена да се одрекне вере. Када је постао управник Никомидије, изложио ју је мучењу. Житије описује њену молитву, истрајност и људе који су, видевши њено сведочење, такође прихватили Христа. Са њом се помиње и група мученика. Јулијана је на крају погубљена."
+          ],
+          "takeaway": "Достојанство и вера не постају мање вредни када их други покушавају потиснути силом."
+        },
+        "sr-Latn": {
+          "title": "Sveta mučenica Julijana",
+          "intro": "Julijana Nikomidijska poštuje se kao mučenica koja je istrajala u hrišćanskoj veri uprkos pritisku porodice i vlasti. Njeno žitije stavlja u središte slobodu savesti i vernost Hristu.",
+          "body": [
+            "Prema predanju, rođena je u neznabožačkoj porodici, a veru je prihvatila slušajući jevanđelsku propoved. Odbila je brak sa Elevsijem jer nije želela zajednicu u kojoj bi bila prinuđena da se odrekne vere. Kada je postao upravnik Nikomidije, izložio ju je mučenju. Žitije opisuje njenu molitvu, istrajnost i ljude koji su, videvši njeno svedočenje, takođe prihvatili Hrista. Sa njom se pominje i grupa mučenika. Julijana je na kraju pogubljena."
+          ],
+          "takeaway": "Dostojanstvo i vera ne postaju manje vredni kada ih drugi pokušavaju potisnuti silom."
+        }
+      }
+    },
+    {
+      "id": "anastasia-sirmium",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-04"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Света великомученица Анастасија",
+          "intro": "Анастасија, позната и као Узорешитељница, у црквеном предању посебно је повезана са помагањем заточеним хришћанима. Њен спомен показује милосрђе усмерено на људе који су остали без слободе и заштите.",
+          "body": [
+            "Житије говори да је одрасла у Риму, где ју је мајка хришћанка поверила учитељу Хрисогону. Од њега је учила и писменост и веру. Касније је, упркос противљењу мужа, посећивала тамнице. Затвореницима је доносила потребне ствари, чистила ране и олакшавала патњу. Када јој је кретање било забрањено, тешко јој је падало што више не може да им служи. Црква је прославља међу мученицима."
+          ],
+          "takeaway": "Саосећање добија пуну тежину када постане конкретна помоћ човеку чија се невоља лако заборавља."
+        },
+        "sr-Latn": {
+          "title": "Sveta velikomučenica Anastasija",
+          "intro": "Anastasija, poznata i kao Uzorešiteljnica, u crkvenom predanju posebno je povezana sa pomaganjem zatočenim hrišćanima. Njen spomen pokazuje milosrđe usmereno na ljude koji su ostali bez slobode i zaštite.",
+          "body": [
+            "Žitije govori da je odrasla u Rimu, gde ju je majka hrišćanka poverila učitelju Hrisogonu. Od njega je učila i pismenost i veru. Kasnije je, uprkos protivljenju muža, posećivala tamnice. Zatvorenicima je donosila potrebne stvari, čistila rane i olakšavala patnju. Kada joj je kretanje bilo zabranjeno, teško joj je padalo što više ne može da im služi. Crkva je proslavlja među mučenicima."
+          ],
+          "takeaway": "Saosećanje dobija punu težinu kada postane konkretna pomoć čoveku čija se nevolja lako zaboravlja."
+        }
+      }
+    },
+    {
+      "id": "ten-martyrs-crete",
+      "revision": 1,
+      "type": "group",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-05"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Светих десет мученика критских",
+          "intro": "Десет критских мученика Црква прославља као заједницу хришћана који су остали верни Христу током прогона у време цара Декија. Њихов заједнички спомен чува сећање на људе различитих имена, уједињене истом вером.",
+          "body": [
+            "У житију се наводе Теодул, Сатурнин, Евпор, Геласије, Евникијан, Зотик, Помпије, Авгатопус, Василид и Еварест. Предање описује њихову постојаност пред осудом и заједничку молитву уочи смрти. У тој молитви присутна је и брига за оне који их прогоне. Зато њихово сведочење није само прича о издржљивости, већ и о одбијању да се на насиље одговори мржњом."
+          ],
+          "takeaway": "Заједништво може да укрепи човека у искушењу, а молитва за непријатеља да сачува срце од огорчења."
+        },
+        "sr-Latn": {
+          "title": "Svetih deset mučenika kritskih",
+          "intro": "Deset kritskih mučenika Crkva proslavlja kao zajednicu hrišćana koji su ostali verni Hristu tokom progona u vreme cara Dekija. Njihov zajednički spomen čuva sećanje na ljude različitih imena, ujedinjene istom verom.",
+          "body": [
+            "U žitiju se navode Teodul, Saturnin, Evpor, Gelasije, Evnikijan, Zotik, Pompije, Avgatopus, Vasilid i Evarest. Predanje opisuje njihovu postojanost pred osudom i zajedničku molitvu uoči smrti. U toj molitvi prisutna je i briga za one koji ih progone. Zato njihovo svedočenje nije samo priča o izdržljivosti, već i o odbijanju da se na nasilje odgovori mržnjom."
+          ],
+          "takeaway": "Zajedništvo može da ukrepi čoveka u iskušenju, a molitva za neprijatelja da sačuva srce od ogorčenja."
+        }
+      }
+    },
+    {
+      "id": "nativity-eve",
+      "revision": 1,
+      "type": "feast",
+      "subtype": "feast",
+      "source_ids": [
+        "mcp-january-06"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Бадњи дан",
+          "intro": "Бадњи дан је навечерје Рођења Христовог. У српској традицији прати га припрема дома и породице за Божић, а посебно место има бадњак, по коме је дан добио име.",
+          "body": [
+            "Црквени извор описује различите облике овог обичаја: доношење бадњака, окупљање укућана и припремање празничне трпезе. У градским условима бадњак се може добити и у храму. Обичаји се разликују од места до места, па њихов појединачни облик није мерило нечије вере. Смисао припреме је окретање догађају Христовог рођења и људима са којима делимо живот. Празнична радост добија дубину када у дому има места за мир, захвалност и пажњу према другом."
+          ],
+          "takeaway": "Припрема за празник обухвата и односе са људима, а не само оно што припремамо на столу."
+        },
+        "sr-Latn": {
+          "title": "Badnji dan",
+          "intro": "Badnji dan je navečerje Rođenja Hristovog. U srpskoj tradiciji prati ga priprema doma i porodice za Božić, a posebno mesto ima badnjak, po kome je dan dobio ime.",
+          "body": [
+            "Crkveni izvor opisuje različite oblike ovog običaja: donošenje badnjaka, okupljanje ukućana i pripremanje praznične trpeze. U gradskim uslovima badnjak se može dobiti i u hramu. Običaji se razlikuju od mesta do mesta, pa njihov pojedinačni oblik nije merilo nečije vere. Smisao pripreme je okretanje događaju Hristovog rođenja i ljudima sa kojima delimo život. Praznična radost dobija dubinu kada u domu ima mesta za mir, zahvalnost i pažnju prema drugom."
+          ],
+          "takeaway": "Priprema za praznik obuhvata i odnose sa ljudima, a ne samo ono što pripremamo na stolu."
+        }
+      }
+    },
+    {
+      "id": "nativity-christ",
+      "revision": 1,
+      "type": "feast",
+      "subtype": "feast",
+      "source_ids": [
+        "mcp-january-07"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Рођење Христово — Божић",
+          "intro": "На Божић Црква прославља рођење Господа Исуса Христа. У средишту празника је вера да је Син Божји постао човек и дошао у свет ради спасења људи.",
+          "body": [
+            "Јеванђелско казивање води нас у Витлејем, куда су Марија и Јосиф дошли због пописа. Христос је рођен у скромним условима и положен у јасле. Пастири су чули радосну вест, а мудраци са Истока дошли су да Му се поклоне. У црквеном тумачењу, тај сусрет различитих људи открива да радост Христовог доласка није намењена само једном кругу или народу. Божићно славље зато позива на благодарност, мир и отвореност према ближњима."
+          ],
+          "takeaway": "Величина празника открива се и у скромности, пажњи и спремности да другоме направимо место."
+        },
+        "sr-Latn": {
+          "title": "Rođenje Hristovo — Božić",
+          "intro": "Na Božić Crkva proslavlja rođenje Gospoda Isusa Hrista. U središtu praznika je vera da je Sin Božji postao čovek i došao u svet radi spasenja ljudi.",
+          "body": [
+            "Jevanđelsko kazivanje vodi nas u Vitlejem, kuda su Marija i Josif došli zbog popisa. Hristos je rođen u skromnim uslovima i položen u jasle. Pastiri su čuli radosnu vest, a mudraci sa Istoka došli su da Mu se poklone. U crkvenom tumačenju, taj susret različitih ljudi otkriva da radost Hristovog dolaska nije namenjena samo jednom krugu ili narodu. Božićno slavlje zato poziva na blagodarnost, mir i otvorenost prema bližnjima."
+          ],
+          "takeaway": "Veličina praznika otkriva se i u skromnosti, pažnji i spremnosti da drugome napravimo mesto."
+        }
+      }
+    },
+    {
+      "id": "theotokos-synaxis",
+      "revision": 1,
+      "type": "feast",
+      "subtype": "feast",
+      "source_ids": [
+        "mcp-january-08"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Сабор Пресвете Богородице",
+          "intro": "Другог дана Божића Црква нарочито прославља Пресвету Богородицу, Мајку Господа Исуса Христа. Овај спомен остаје тесно повезан са празником Његовог рођења.",
+          "body": [
+            "Назив сабор указује на окупљање верних ради заједничког богослужења. Празник тако не издваја Богородицу из догађаја Божића, него усмерава пажњу на њену улогу у њему. У извору се помиње стари охридски обичај да се свештенство и народ овом приликом саберу у једном Богородичином храму. Заједничка молитва показује да се поштовање светих живи у заједници. Божићна радост наставља се захвалношћу и сећањем на ону која је родила Христа."
+          ],
+          "takeaway": "Захвалност може да прошири нашу пажњу са самог догађаја на личности и односе без којих га не бисмо разумели."
+        },
+        "sr-Latn": {
+          "title": "Sabor Presvete Bogorodice",
+          "intro": "Drugog dana Božića Crkva naročito proslavlja Presvetu Bogorodicu, Majku Gospoda Isusa Hrista. Ovaj spomen ostaje tesno povezan sa praznikom Njegovog rođenja.",
+          "body": [
+            "Naziv sabor ukazuje na okupljanje vernih radi zajedničkog bogosluženja. Praznik tako ne izdvaja Bogorodicu iz događaja Božića, nego usmerava pažnju na njenu ulogu u njemu. U izvoru se pominje stari ohridski običaj da se sveštenstvo i narod ovom prilikom saberu u jednom Bogorodičinom hramu. Zajednička molitva pokazuje da se poštovanje svetih živi u zajednici. Božićna radost nastavlja se zahvalnošću i sećanjem na onu koja je rodila Hrista."
+          ],
+          "takeaway": "Zahvalnost može da proširi našu pažnju sa samog događaja na ličnosti i odnose bez kojih ga ne bismo razumeli."
+        }
+      }
+    },
+    {
+      "id": "stephen-protomartyr",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-09"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети првомученик и архиђакон Стефан",
+          "intro": "Свети Стефан је у Цркви познат као првомученик, први који је својим животом посведочио веру у васкрслог Христа. Његово име повезано је и са служењем у првој јерусалимској заједници.",
+          "body": [
+            "Дела апостолска описују избор седморице који су преузели бригу о свакодневним потребама верних. Стефан је био међу њима. Његово служење било је праћено јавним исповедањем вере, због чега је оптужен и изведен пред суд. Страдао је каменовањем, молећи се за оне који су га убијали. Црквено сећање зато спаја његову бригу за заједницу, храброст у сведочењу и праштање у најтежем часу."
+          ],
+          "takeaway": "Служити ближњима, говорити истину и не одговорити мржњом јесу различити изрази исте љубави."
+        },
+        "sr-Latn": {
+          "title": "Sveti prvomučenik i arhiđakon Stefan",
+          "intro": "Sveti Stefan je u Crkvi poznat kao prvomučenik, prvi koji je svojim životom posvedočio veru u vaskrslog Hrista. Njegovo ime povezano je i sa služenjem u prvoj jerusalimskoj zajednici.",
+          "body": [
+            "Dela apostolska opisuju izbor sedmorice koji su preuzeli brigu o svakodnevnim potrebama vernih. Stefan je bio među njima. Njegovo služenje bilo je praćeno javnim ispovedanjem vere, zbog čega je optužen i izveden pred sud. Stradao je kamenovanjem, moleći se za one koji su ga ubijali. Crkveno sećanje zato spaja njegovu brigu za zajednicu, hrabrost u svedočenju i praštanje u najtežem času."
+          ],
+          "takeaway": "Služiti bližnjima, govoriti istinu i ne odgovoriti mržnjom jesu različiti izrazi iste ljubavi."
+        }
+      }
+    },
+    {
+      "id": "martyrs-nicomedia-twenty-thousand",
+      "revision": 1,
+      "type": "group",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-10"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети мученици никомидијски",
+          "intro": "Црква овога дана чува спомен никомидијских мученика, у предању познатих као двадесет хиљада пострадалих. Тај број припада житијском казивању и не представља савремени историјски попис жртава.",
+          "body": [
+            "Према житију, за време цара Максимијана хришћани су се сабрали у храму на прослави Христовог рођења. Војска је окружила храм, а окупљени су били приморавани да принесу жртву незнабожачким боговима. Одбили су да се одрекну Христа. Предање описује њихову заједничку молитву и страдање у запаљеном храму. Међу пострадалима памте се мушкарци и жене, млади и деца, као једна црквена заједница."
+          ],
+          "takeaway": "Заједничко сећање на жртве позива нас да чувамо достојанство сваке личности, а не да се задржимо само на броју."
+        },
+        "sr-Latn": {
+          "title": "Sveti mučenici nikomidijski",
+          "intro": "Crkva ovoga dana čuva spomen nikomidijskih mučenika, u predanju poznatih kao dvadeset hiljada postradalih. Taj broj pripada žitijskom kazivanju i ne predstavlja savremeni istorijski popis žrtava.",
+          "body": [
+            "Prema žitiju, za vreme cara Maksimijana hrišćani su se sabrali u hramu na proslavi Hristovog rođenja. Vojska je okružila hram, a okupljeni su bili primoravani da prinesu žrtvu neznabožačkim bogovima. Odbili su da se odreknu Hrista. Predanje opisuje njihovu zajedničku molitvu i stradanje u zapaljenom hramu. Među postradalima pamte se muškarci i žene, mladi i deca, kao jedna crkvena zajednica."
+          ],
+          "takeaway": "Zajedničko sećanje na žrtve poziva nas da čuvamo dostojanstvo svake ličnosti, a ne da se zadržimo samo na broju."
+        }
+      }
+    },
+    {
+      "id": "holy-innocents-bethlehem",
+      "revision": 1,
+      "type": "group",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-11"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети младенци витлејемски",
+          "intro": "Спомен витлејемских младенаца подсећа на страдање деце после Христовог рођења. Црквено предање помиње четрнаест хиљада младенаца; тај број није наведен у самом јеванђелском извештају.",
+          "body": [
+            "Јеванђеље по Матеју говори о Ироду који је, страхујући за власт, наредио убијање мале деце у Витлејему и околини. Мудраци му нису открили где се налази Исус, него су се другим путем вратили у своју земљу. У празничном сећању, радост Рођења Христовог сусреће се са болом невиних и њихових породица. Овај спомен не оправдава патњу, већ чува успомену на оне који нису могли да се одбране."
+          ],
+          "takeaway": "Брига о деци и слабима тражи будност, саосећање и одговорност целе заједнице."
+        },
+        "sr-Latn": {
+          "title": "Sveti mladenci vitlejemski",
+          "intro": "Spomen vitlejemskih mladenaca podseća na stradanje dece posle Hristovog rođenja. Crkveno predanje pominje četrnaest hiljada mladenaca; taj broj nije naveden u samom jevanđelskom izveštaju.",
+          "body": [
+            "Jevanđelje po Mateju govori o Irodu koji je, strahujući za vlast, naredio ubijanje male dece u Vitlejemu i okolini. Mudraci mu nisu otkrili gde se nalazi Isus, nego su se drugim putem vratili u svoju zemlju. U prazničnom sećanju, radost Rođenja Hristovog susreće se sa bolom nevinih i njihovih porodica. Ovaj spomen ne opravdava patnju, već čuva uspomenu na one koji nisu mogli da se odbrane."
+          ],
+          "takeaway": "Briga o deci i slabima traži budnost, saosećanje i odgovornost cele zajednice."
+        }
+      }
+    },
+    {
+      "id": "anysia-thessalonica",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-12"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Света мученица Анисија",
+          "intro": "Анисија Солунска у црквеном предању остаје пример вере повезане са милосрђем и скромним животом. Њено житије почиње богатством које је наследила, али нагласак ставља на начин на који га је употребила.",
+          "body": [
+            "После смрти родитеља, Анисија је поделила имање сиромашнима и живела од сопственог рада. Предање описује њену посвећеност молитви и уздржању. У време прогона хришћана, на путу ка цркви зауставио ју је војник. Исповедила је да припада Христу и није прихватила његов насилни притисак. У том сусрету је убијена, а хришћани су је сахранили са поштовањем."
+          ],
+          "takeaway": "Оно што поседујемо може постати средство помоћи другима; вредност човека не мери се његовим богатством или друштвеном моћи."
+        },
+        "sr-Latn": {
+          "title": "Sveta mučenica Anisija",
+          "intro": "Anisija Solunska u crkvenom predanju ostaje primer vere povezane sa milosrđem i skromnim životom. Njeno žitije počinje bogatstvom koje je nasledila, ali naglasak stavlja na način na koji ga je upotrebila.",
+          "body": [
+            "Posle smrti roditelja, Anisija je podelila imanje siromašnima i živela od sopstvenog rada. Predanje opisuje njenu posvećenost molitvi i uzdržanju. U vreme progona hrišćana, na putu ka crkvi zaustavio ju je vojnik. Ispovedila je da pripada Hristu i nije prihvatila njegov nasilni pritisak. U tom susretu je ubijena, a hrišćani su je sahranili sa poštovanjem."
+          ],
+          "takeaway": "Ono što posedujemo može postati sredstvo pomoći drugima; vrednost čoveka ne meri se njegovim bogatstvom ili društvenom moći."
+        }
+      }
+    },
+    {
+      "id": "melania-younger",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-13"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Преподобна Меланија Римљанка",
+          "intro": "Преподобна Меланија припадала је имућној римској породици, али је свој живот усмерила ка молитви и помагању другима. Њено житије повезује лични подвиг са одговорним располагањем богатством.",
+          "body": [
+            "Заједно са мужем Апинијаном одлучила је да имање употреби за сиромашне, цркве и манастире. Путујући, сусретали су подвижнике и учили од њих. Меланија се посветила читању Светог писма, посту и молитви. Касније је живела на Маслинској гори код Јерусалима, где је основала монашке заједнице. У њеном животу смењују се повлачење у тишину и служење другим људима. Црква је памти као личност која је те две одговорности настојала да сједини."
+          ],
+          "takeaway": "Унутрашњи живот и помоћ ближњима могу да се оснажују међусобно, уместо да се раздвајају."
+        },
+        "sr-Latn": {
+          "title": "Prepodobna Melanija Rimljanka",
+          "intro": "Prepodobna Melanija pripadala je imućnoj rimskoj porodici, ali je svoj život usmerila ka molitvi i pomaganju drugima. Njeno žitije povezuje lični podvig sa odgovornim raspolaganjem bogatstvom.",
+          "body": [
+            "Zajedno sa mužem Apinijanom odlučila je da imanje upotrebi za siromašne, crkve i manastire. Putujući, susretali su podvižnike i učili od njih. Melanija se posvetila čitanju Svetog pisma, postu i molitvi. Kasnije je živela na Maslinskoj gori kod Jerusalima, gde je osnovala monaške zajednice. U njenom životu smenjuju se povlačenje u tišinu i služenje drugim ljudima. Crkva je pamti kao ličnost koja je te dve odgovornosti nastojala da sjedini."
+          ],
+          "takeaway": "Unutrašnji život i pomoć bližnjima mogu da se osnažuju međusobno, umesto da se razdvajaju."
+        }
+      }
+    },
+    {
+      "id": "circumcision-christ",
+      "revision": 1,
+      "type": "feast",
+      "subtype": "feast",
+      "source_ids": [
+        "mcp-january-14"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Обрезање Господње",
+          "intro": "Осмог дана после Божића Црква се сећа Христовог обрезања и давања имена Исус. Догађај припада Његовом детињству и сведочи о стварном уласку у људски живот и историју.",
+          "body": [
+            "Према јеванђелском казивању, испуњен је пропис који је важио у Израиљу, а Детету је дато име најављено пре рођења. У црквеном тумачењу празник наглашава да Христово човештво није привид. Он прихвата живот међу људима и испуњење Закона. Извор повезује старозаветно обрезање са новозаветним крштењем, истичући духовно обновљење човека. Празник се зато не исцрпљује у сећању на један обред, већ усмерава поглед ка смислу Христовог доласка."
+          ],
+          "takeaway": "Вера се односи на стварни живот човека, са његовом телесношћу, временом и одговорностима."
+        },
+        "sr-Latn": {
+          "title": "Obrezanje Gospodnje",
+          "intro": "Osmog dana posle Božića Crkva se seća Hristovog obrezanja i davanja imena Isus. Događaj pripada Njegovom detinjstvu i svedoči o stvarnom ulasku u ljudski život i istoriju.",
+          "body": [
+            "Prema jevanđelskom kazivanju, ispunjen je propis koji je važio u Izrailju, a Detetu je dato ime najavljeno pre rođenja. U crkvenom tumačenju praznik naglašava da Hristovo čoveštvo nije privid. On prihvata život među ljudima i ispunjenje Zakona. Izvor povezuje starozavetno obrezanje sa novozavetnim krštenjem, ističući duhovno obnovljenje čoveka. Praznik se zato ne iscrpljuje u sećanju na jedan obred, već usmerava pogled ka smislu Hristovog dolaska."
+          ],
+          "takeaway": "Vera se odnosi na stvarni život čoveka, sa njegovom telesnošću, vremenom i odgovornostima."
+        }
+      }
+    },
+    {
+      "id": "seraphim-sarov",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-15"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Преподобни Серафим Саровски",
+          "intro": "Серафим Саровски један је од познатих руских подвижника. Рођен као Прохор у Курску, монашки живот започео је у Саровском манастиру и касније постао духовни ослонац многим људима.",
+          "body": [
+            "Житије описује дуге периоде молитве у самоћи, уздржања и тиховања. Тај живот није остао затворен за туђе потребе: Серафим је примао људе и давао им духовне савете. Посебно се памти његова брига о Дивјејевској заједници. Предање истиче и праштање људима који су га тешко повредили. Његов лик тако повезује строг лични подвиг са милошћу према другима, без захтева да сви понове исти животни пут."
+          ],
+          "takeaway": "Тишина и молитва добијају плод у односу према људима, нарочито у спремности да им приступимо без осуде."
+        },
+        "sr-Latn": {
+          "title": "Prepodobni Serafim Sarovski",
+          "intro": "Serafim Sarovski jedan je od poznatih ruskih podvižnika. Rođen kao Prohor u Kursku, monaški život započeo je u Sarovskom manastiru i kasnije postao duhovni oslonac mnogim ljudima.",
+          "body": [
+            "Žitije opisuje duge periode molitve u samoći, uzdržanja i tihovanja. Taj život nije ostao zatvoren za tuđe potrebe: Serafim je primao ljude i davao im duhovne savete. Posebno se pamti njegova briga o Divjejevskoj zajednici. Predanje ističe i praštanje ljudima koji su ga teško povredili. Njegov lik tako povezuje strog lični podvig sa milošću prema drugima, bez zahteva da svi ponove isti životni put."
+          ],
+          "takeaway": "Tišina i molitva dobijaju plod u odnosu prema ljudima, naročito u spremnosti da im pristupimo bez osude."
+        }
+      }
+    },
+    {
+      "id": "malachi-prophet",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-16"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети пророк Малахија",
+          "intro": "Малахија припада старозаветним пророцима, а његова књига заузима важно место у хришћанском читању припреме за Христов долазак. Црквено предање смешта његову службу после повратка из вавилонског ропства.",
+          "body": [
+            "У његовом пророчком сведочењу истичу се позив на верност Богу и опомена због немарности у верском животу. Критика није упућена само народу већ и његовим духовним предводницима. Црква у Малахијиним речима препознаје и најаву службе Јована Крститеља. Тако се његов спомен повезује са одговорношћу за сопствени живот и спремношћу да се прими Божји позив. Пророчка опомена усмерава ка промени, а не ка самозадовољству."
+          ],
+          "takeaway": "Припадност заједници не замењује личну верност; потребно је проверавати да ли наше поступке прати оно што исповедамо."
+        },
+        "sr-Latn": {
+          "title": "Sveti prorok Malahija",
+          "intro": "Malahija pripada starozavetnim prorocima, a njegova knjiga zauzima važno mesto u hrišćanskom čitanju pripreme za Hristov dolazak. Crkveno predanje smešta njegovu službu posle povratka iz vavilonskog ropstva.",
+          "body": [
+            "U njegovom proročkom svedočenju ističu se poziv na vernost Bogu i opomena zbog nemarnosti u verskom životu. Kritika nije upućena samo narodu već i njegovim duhovnim predvodnicima. Crkva u Malahijinim rečima prepoznaje i najavu službe Jovana Krstitelja. Tako se njegov spomen povezuje sa odgovornošću za sopstveni život i spremnošću da se primi Božji poziv. Proročka opomena usmerava ka promeni, a ne ka samozadovoljstvu."
+          ],
+          "takeaway": "Pripadnost zajednici ne zamenjuje ličnu vernost; potrebno je proveravati da li naše postupke prati ono što ispovedamo."
+        }
+      }
+    },
+    {
+      "id": "seventy-apostles-synaxis",
+      "revision": 1,
+      "type": "group",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-17"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Сабор светих седамдесет апостола",
+          "intro": "Поред Дванаесторице, јеванђелско казивање помиње и шири круг Христових ученика послатих да проповедају. Црква њихово заједничко служење прославља Сабором светих седамдесет апостола.",
+          "body": [
+            "Јеванђеље по Луки описује слање ученика по двојицу у места у која је Господ намеравао да дође. Предање њихову службу повезује са ширењем вере и утврђивањем црквених заједница. Нису сви имали исту улогу или исту животну причу, али се заједнички спомен односи на њихов апостолски труд. Поред овог саборног празновања, поједини апостоли имају и засебне спомене. Зато заједнички и појединачни спомен не треба мешати као да су истоветни догађаји."
+          ],
+          "takeaway": "Велики посао заједнице често почива на многим сарадницима чија имена нису подједнако позната."
+        },
+        "sr-Latn": {
+          "title": "Sabor svetih sedamdeset apostola",
+          "intro": "Pored Dvanaestorice, jevanđelsko kazivanje pominje i širi krug Hristovih učenika poslatih da propovedaju. Crkva njihovo zajedničko služenje proslavlja Saborom svetih sedamdeset apostola.",
+          "body": [
+            "Jevanđelje po Luki opisuje slanje učenika po dvojicu u mesta u koja je Gospod nameravao da dođe. Predanje njihovu službu povezuje sa širenjem vere i utvrđivanjem crkvenih zajednica. Nisu svi imali istu ulogu ili istu životnu priču, ali se zajednički spomen odnosi na njihov apostolski trud. Pored ovog sabornog praznovanja, pojedini apostoli imaju i zasebne spomene. Zato zajednički i pojedinačni spomen ne treba mešati kao da su istovetni događaji."
+          ],
+          "takeaway": "Veliki posao zajednice često počiva na mnogim saradnicima čija imena nisu podjednako poznata."
+        }
+      }
+    },
+    {
+      "id": "theophany-eve",
+      "revision": 1,
+      "type": "feast",
+      "subtype": "feast",
+      "source_ids": [
+        "mcp-january-18"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Крстовдан — навечерје Богојављења",
+          "intro": "Зимски Крстовдан је дан уочи Богојављења. У црквеном календару повезан је са припремом за празник Христовог крштења у Јордану и са освећењем воде.",
+          "body": [
+            "Овај спомен треба разликовати од јесењег Крстовдана, односно Воздвижења Часног крста. Иако у свакодневном говору деле исто име, реч је о различитим празничним поводима. Извор наглашава повезаност зимског Крстовдана, Богојављења и спомена Јована Крститеља. Та целина усмерава пажњу на крштење, покајање и обновљење живота. Чин водоосвећења припада молитви Цркве; његов смисао није одвојен од вере и живота у заједници."
+          ],
+          "takeaway": "Исти назив не мора да значи исти празник. Разумевање повода помаже да обичај остане повезан са својим духовним смислом."
+        },
+        "sr-Latn": {
+          "title": "Krstovdan — navečerje Bogojavljenja",
+          "intro": "Zimski Krstovdan je dan uoči Bogojavljenja. U crkvenom kalendaru povezan je sa pripremom za praznik Hristovog krštenja u Jordanu i sa osvećenjem vode.",
+          "body": [
+            "Ovaj spomen treba razlikovati od jesenjeg Krstovdana, odnosno Vozdviženja Časnog krsta. Iako u svakodnevnom govoru dele isto ime, reč je o različitim prazničnim povodima. Izvor naglašava povezanost zimskog Krstovdana, Bogojavljenja i spomena Jovana Krstitelja. Ta celina usmerava pažnju na krštenje, pokajanje i obnovljenje života. Čin vodoosvećenja pripada molitvi Crkve; njegov smisao nije odvojen od vere i života u zajednici."
+          ],
+          "takeaway": "Isti naziv ne mora da znači isti praznik. Razumevanje povoda pomaže da običaj ostane povezan sa svojim duhovnim smislom."
+        }
+      }
+    },
+    {
+      "id": "theophany",
+      "revision": 1,
+      "type": "feast",
+      "subtype": "feast",
+      "source_ids": [
+        "mcp-january-19"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Богојављење — Крштење Господње",
+          "intro": "Богојављење је празник Христовог крштења у реци Јордану. Црква у том догађају прославља јављање Свете Тројице и почетак јавног Христовог служења.",
+          "body": [
+            "Јован Крститељ крштава Исуса, чује се сведочење Оца, а Дух Свети јавља се у виду голуба. У црквеном тумачењу, Христос долази на Јордан из смирења и ради освећења људског живота. Зато празник није само сећање на воду или место догађаја. Он упућује на Божју близину човеку и обновљење творевине. Велико водоосвећење прати празновање као молитвени чин Цркве, повезан са том вером."
+          ],
+          "takeaway": "Смисао празника позива нас да освећење живота тражимо и у покајању, кротости и љубави, а не само у спољашњем обичају."
+        },
+        "sr-Latn": {
+          "title": "Bogojavljenje — Krštenje Gospodnje",
+          "intro": "Bogojavljenje je praznik Hristovog krštenja u reci Jordanu. Crkva u tom događaju proslavlja javljanje Svete Trojice i početak javnog Hristovog služenja.",
+          "body": [
+            "Jovan Krstitelj krštava Isusa, čuje se svedočenje Oca, a Duh Sveti javlja se u vidu goluba. U crkvenom tumačenju, Hristos dolazi na Jordan iz smirenja i radi osvećenja ljudskog života. Zato praznik nije samo sećanje na vodu ili mesto događaja. On upućuje na Božju blizinu čoveku i obnovljenje tvorevine. Veliko vodoosvećenje prati praznovanje kao molitveni čin Crkve, povezan sa tom verom."
+          ],
+          "takeaway": "Smisao praznika poziva nas da osvećenje života tražimo i u pokajanju, krotosti i ljubavi, a ne samo u spoljašnjem običaju."
+        }
+      }
+    },
+    {
+      "id": "john-baptist-synaxis",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-20"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Сабор Светог Јована Крститеља",
+          "intro": "Дан после Богојављења посвећен је Светом Јовану, пророку, Претечи и Крститељу Господњем. Његов спомен непосредно је везан за догађај Христовог крштења у Јордану.",
+          "body": [
+            "Назив Претеча указује на онога који припрема пут, а Крститељ на Јованову службу у том јеванђелском догађају. Сабор означава заједничко окупљање верних у његову част. Извор објашњава да је Црква после празника Крштења Господњег издвојила дан за онога који је у њему послужио. Овај спомен није истоветан са другим Јовановим празницима, попут рођења или усековања главе. Сви се односе на исту личност, али чувају различите поводе празновања."
+          ],
+          "takeaway": "Истински служити значи помоћи другима да препознају оно што је важније од наше сопствене улоге."
+        },
+        "sr-Latn": {
+          "title": "Sabor Svetog Jovana Krstitelja",
+          "intro": "Dan posle Bogojavljenja posvećen je Svetom Jovanu, proroku, Preteči i Krstitelju Gospodnjem. Njegov spomen neposredno je vezan za događaj Hristovog krštenja u Jordanu.",
+          "body": [
+            "Naziv Preteča ukazuje na onoga koji priprema put, a Krstitelj na Jovanovu službu u tom jevanđelskom događaju. Sabor označava zajedničko okupljanje vernih u njegovu čast. Izvor objašnjava da je Crkva posle praznika Krštenja Gospodnjeg izdvojila dan za onoga koji je u njemu poslužio. Ovaj spomen nije istovetan sa drugim Jovanovim praznicima, poput rođenja ili usekovanja glave. Svi se odnose na istu ličnost, ali čuvaju različite povode praznovanja."
+          ],
+          "takeaway": "Istinski služiti znači pomoći drugima da prepoznaju ono što je važnije od naše sopstvene uloge."
+        }
+      }
+    },
+    {
+      "id": "julian-basilissa-egypt",
+      "revision": 1,
+      "type": "group",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-21"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети Јулијан и Василиса",
+          "intro": "Јулијан и Василиса у црквеном предању памте се као супружници који су заједнички живот усмерили ка хришћанском подвигу. Њихов спомен повезан је са верношћу Христу у време прогона.",
+          "body": [
+            "Житије описује Јулијана као младића из Египта, посвећеног учењу и читању Светог писма. На подстицај родитеља ступио је у брак, али је са Василисом договорио живот у уздржању. Њихова одлука представљена је као заједничко опредељење, а не као наметање једног супружника другом. Око њих су се окупљали људи који су желели да следе хришћански начин живота. Црквено сећање наглашава њихову посвећеност и сведочење вере."
+          ],
+          "takeaway": "Заједнички живот тражи узајамно разумевање, слободан договор и одговорност за оно чему заједно тежимо."
+        },
+        "sr-Latn": {
+          "title": "Sveti Julijan i Vasilisa",
+          "intro": "Julijan i Vasilisa u crkvenom predanju pamte se kao supružnici koji su zajednički život usmerili ka hrišćanskom podvigu. Njihov spomen povezan je sa vernošću Hristu u vreme progona.",
+          "body": [
+            "Žitije opisuje Julijana kao mladića iz Egipta, posvećenog učenju i čitanju Svetog pisma. Na podsticaj roditelja stupio je u brak, ali je sa Vasilisom dogovorio život u uzdržanju. Njihova odluka predstavljena je kao zajedničko opredeljenje, a ne kao nametanje jednog supružnika drugom. Oko njih su se okupljali ljudi koji su želeli da slede hrišćanski način života. Crkveno sećanje naglašava njihovu posvećenost i svedočenje vere."
+          ],
+          "takeaway": "Zajednički život traži uzajamno razumevanje, slobodan dogovor i odgovornost za ono čemu zajedno težimo."
+        }
+      }
+    },
+    {
+      "id": "polyeuctus-melitene",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-22"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети мученик Полиевкт",
+          "intro": "Полиевкт је у црквеном предању познат као мученик из Мелитине у Јерменији. Његово житије посебно истиче пријатељство са хришћанином Неархом и одлуку да прихвати веру.",
+          "body": [
+            "Обојица су били војници, али Полиевкт у почетку није био крштен. Када је почео прогон хришћана, Неарха је бринула могућност да њихово пријатељство остане без заједничке вере. Полиевкт је затим јавно исповедио Христа и сукобио се са захтевима власти. Због тога је мучен и осуђен на смрт. Предање описује његов опроштај од пријатеља као потврду љубави која није нестала пред страдањем."
+          ],
+          "takeaway": "Пријатељство може да помогне човеку у преиспитивању живота, али одговор на питање вере остаје његова лична одлука."
+        },
+        "sr-Latn": {
+          "title": "Sveti mučenik Polievkt",
+          "intro": "Polievkt je u crkvenom predanju poznat kao mučenik iz Melitine u Jermeniji. Njegovo žitije posebno ističe prijateljstvo sa hrišćaninom Nearhom i odluku da prihvati veru.",
+          "body": [
+            "Obojica su bili vojnici, ali Polievkt u početku nije bio kršten. Kada je počeo progon hrišćana, Nearha je brinula mogućnost da njihovo prijateljstvo ostane bez zajedničke vere. Polievkt je zatim javno ispovedio Hrista i sukobio se sa zahtevima vlasti. Zbog toga je mučen i osuđen na smrt. Predanje opisuje njegov oproštaj od prijatelja kao potvrdu ljubavi koja nije nestala pred stradanjem."
+          ],
+          "takeaway": "Prijateljstvo može da pomogne čoveku u preispitivanju života, ali odgovor na pitanje vere ostaje njegova lična odluka."
+        }
+      }
+    },
+    {
+      "id": "gregory-nyssa",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-23"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети Григорије Ниски",
+          "intro": "Григорије Ниски био је епископ Нисе у Кападокији и један од значајних хришћанских богослова четвртог века. Био је брат Светог Василија Великог, али има сопствену животну причу и богословско дело.",
+          "body": [
+            "Извор описује његов пут од широког образовања ка монашком и епископском служењу. Као епископ бранио је православно исповедање Свете Тројице и због тога трпео противљење и прогонство. После повратка на своју катедру наставио је да поучава и пише. Његова мисао није била одвојена од живота Цркве: учење је служило разумевању вере и духовном узрастању људи. Не треба га мешати са Светим Григоријем Богословом."
+          ],
+          "takeaway": "Знање постаје плодотворно када га прати одговорност за истину и за људе којима је намењено."
+        },
+        "sr-Latn": {
+          "title": "Sveti Grigorije Niski",
+          "intro": "Grigorije Niski bio je episkop Nise u Kapadokiji i jedan od značajnih hrišćanskih bogoslova četvrtog veka. Bio je brat Svetog Vasilija Velikog, ali ima sopstvenu životnu priču i bogoslovsko delo.",
+          "body": [
+            "Izvor opisuje njegov put od širokog obrazovanja ka monaškom i episkopskom služenju. Kao episkop branio je pravoslavno ispovedanje Svete Trojice i zbog toga trpeo protivljenje i progonstvo. Posle povratka na svoju katedru nastavio je da poučava i piše. Njegova misao nije bila odvojena od života Crkve: učenje je služilo razumevanju vere i duhovnom uzrastanju ljudi. Ne treba ga mešati sa Svetim Grigorijem Bogoslovom."
+          ],
+          "takeaway": "Znanje postaje plodotvorno kada ga prati odgovornost za istinu i za ljude kojima je namenjeno."
+        }
+      }
+    },
+    {
+      "id": "theodosius-cenobiarch",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-24"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Преподобни Теодосије Велики",
+          "intro": "Теодосије Велики у црквеном предању посебно је повезан са уређењем монашког општежића. Његов живот показује како лични подвиг може да прерасте у бригу о широкој заједници.",
+          "body": [
+            "Рођен је у Кападокији, а око њега су се касније окупљали монаси различитих језика и порекла. Житије описује богослужење на више језика, уз заједничко причешћивање, трпезу, рад и имовину. Различитост није укидала припадност истој заједници. Теодосије је сопственим животом давао пример молитве, труда и трпљења. Његово служење није било само у организовању манастира, него и у свакодневном старању о братији."
+          ],
+          "takeaway": "Заједништво не захтева да сви буду исти; тражи да разлике прате узајамна одговорност, поштовање и заједнички труд."
+        },
+        "sr-Latn": {
+          "title": "Prepodobni Teodosije Veliki",
+          "intro": "Teodosije Veliki u crkvenom predanju posebno je povezan sa uređenjem monaškog opštežića. Njegov život pokazuje kako lični podvig može da preraste u brigu o širokoj zajednici.",
+          "body": [
+            "Rođen je u Kapadokiji, a oko njega su se kasnije okupljali monasi različitih jezika i porekla. Žitije opisuje bogosluženje na više jezika, uz zajedničko pričešćivanje, trpezu, rad i imovinu. Različitost nije ukidala pripadnost istoj zajednici. Teodosije je sopstvenim životom davao primer molitve, truda i trpljenja. Njegovo služenje nije bilo samo u organizovanju manastira, nego i u svakodnevnom staranju o bratiji."
+          ],
+          "takeaway": "Zajedništvo ne zahteva da svi budu isti; traži da razlike prate uzajamna odgovornost, poštovanje i zajednički trud."
+        }
+      }
+    },
+    {
+      "id": "tatiana-rome",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-25"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Света мученица Татијана",
+          "intro": "Татијана Римска поштује се као хришћанска мученица и ђакониса. У изворима се њено име јавља и у облику Татјана; реч је о истој личности, а не о два различита спомена.",
+          "body": [
+            "Житије описује њено порекло из угледне римске породице и служење у Цркви. За време прогона изложена је мучењу, али није пристала да се одрекне Христа. Посебно је истакнута њена молитва за људе који су је мучили. Црквено предање затим говори о њеној истрајности и погубљењу заједно са оцем. У сећању на њу спајају се верност, служење и праштање."
+          ],
+          "takeaway": "Духовна чврстина не мора да буде праћена огорчењем; могуће је бранити своје уверење и не престати молити се за другога."
+        },
+        "sr-Latn": {
+          "title": "Sveta mučenica Tatijana",
+          "intro": "Tatijana Rimska poštuje se kao hrišćanska mučenica i đakonisa. U izvorima se njeno ime javlja i u obliku Tatjana; reč je o istoj ličnosti, a ne o dva različita spomena.",
+          "body": [
+            "Žitije opisuje njeno poreklo iz ugledne rimske porodice i služenje u Crkvi. Za vreme progona izložena je mučenju, ali nije pristala da se odrekne Hrista. Posebno je istaknuta njena molitva za ljude koji su je mučili. Crkveno predanje zatim govori o njenoj istrajnosti i pogubljenju zajedno sa ocem. U sećanju na nju spajaju se vernost, služenje i praštanje."
+          ],
+          "takeaway": "Duhovna čvrstina ne mora da bude praćena ogorčenjem; moguće je braniti svoje uverenje i ne prestati moliti se za drugoga."
+        }
+      }
+    },
+    {
+      "id": "hermylus-stratonicus",
+      "revision": 1,
+      "type": "group",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-26"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети мученици Ермил и Стратоник",
+          "intro": "Ермил и Стратоник су ранохришћански мученици чији је спомен повезан са Београдом и Дунавом. Црква их заједно памти због вере и солидарности која се показала у време прогона.",
+          "body": [
+            "Према житију, Ермил је био ђакон, ухапшен зато што је исповедао Христа. Стратоник, његов тамничар и потајни хришћанин, саосећао је са његовим страдањем. Када је и његова вера откривена, обојица су осуђена на смрт. Предање говори да су заједно бачени у Дунав, а да су хришћани касније пронашли и сахранили њихова тела. Њихов заједнички спомен чува и сећање на хришћанске корене ових простора."
+          ],
+          "takeaway": "Саосећање постаје сведочење када се усудимо да останемо уз човека који трпи неправду."
+        },
+        "sr-Latn": {
+          "title": "Sveti mučenici Ermil i Stratonik",
+          "intro": "Ermil i Stratonik su ranohrišćanski mučenici čiji je spomen povezan sa Beogradom i Dunavom. Crkva ih zajedno pamti zbog vere i solidarnosti koja se pokazala u vreme progona.",
+          "body": [
+            "Prema žitiju, Ermil je bio đakon, uhapšen zato što je ispovedao Hrista. Stratonik, njegov tamničar i potajni hrišćanin, saosećao je sa njegovim stradanjem. Kada je i njegova vera otkrivena, obojica su osuđena na smrt. Predanje govori da su zajedno bačeni u Dunav, a da su hrišćani kasnije pronašli i sahranili njihova tela. Njihov zajednički spomen čuva i sećanje na hrišćanske korene ovih prostora."
+          ],
+          "takeaway": "Saosećanje postaje svedočenje kada se usudimo da ostanemo uz čoveka koji trpi nepravdu."
+        }
+      }
+    },
+    {
+      "id": "sava-serbian",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-27"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети Сава, први архиепископ српски",
+          "intro": "Свети Сава био је први архиепископ аутокефалне Српске цркве и једна од средишњих личности њене историје. Његово служење обухватало је монашки живот, црквено уређење, просвећивање и миротворство.",
+          "body": [
+            "Као син Стефана Немање напустио је владарски двор и отишао на Свету Гору. Са оцем, монахом Симеоном, обновио је Хиландар. Касније је радио на самосталности и уређењу Српске цркве, старајући се о манастирима, храмовима и народу. Извор истиче његова путовања у Свету земљу и напоре да мири завађене. Његов спомен зато превазилази сећање на једну историјску службу: повезује веру, образовање и одговорност за заједницу."
+          ],
+          "takeaway": "Знање и положај добијају највећи смисао када служе миру и добру других људи."
+        },
+        "sr-Latn": {
+          "title": "Sveti Sava, prvi arhiepiskop srpski",
+          "intro": "Sveti Sava bio je prvi arhiepiskop autokefalne Srpske crkve i jedna od središnjih ličnosti njene istorije. Njegovo služenje obuhvatalo je monaški život, crkveno uređenje, prosvećivanje i mirotvorstvo.",
+          "body": [
+            "Kao sin Stefana Nemanje napustio je vladarski dvor i otišao na Svetu Goru. Sa ocem, monahom Simeonom, obnovio je Hilandar. Kasnije je radio na samostalnosti i uređenju Srpske crkve, starajući se o manastirima, hramovima i narodu. Izvor ističe njegova putovanja u Svetu zemlju i napore da miri zavađene. Njegov spomen zato prevazilazi sećanje na jednu istorijsku službu: povezuje veru, obrazovanje i odgovornost za zajednicu."
+          ],
+          "takeaway": "Znanje i položaj dobijaju najveći smisao kada služe miru i dobru drugih ljudi."
+        }
+      }
+    },
+    {
+      "id": "paul-thebes",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-28"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Преподобни Павле Тивејски",
+          "intro": "Павле Тивејски убраја се међу ране хришћанске пустињаке. Његов спомен у црквеном предању повезан је са животом у самоћи и одрицањем од богатства ради посвећености Богу.",
+          "body": [
+            "Житије говори да је наследио имање у Египту, али се, суочен са претњом прогона и породичним спором, повукао у пустињу. Тамо је остао у дугом подвигу. Предање посебно описује сусрет са Светим Антонијем Великим, који је у Павлу препознао дубину духовног живота. Тај сусрет показује да се вредност нечијег труда не мери његовом јавношћу или славом. Павле је остао познат управо по животу далеко од јавног признања."
+          ],
+          "takeaway": "Скривен и ненаметљив труд може бити драгоцен и када га други дуго не примећују."
+        },
+        "sr-Latn": {
+          "title": "Prepodobni Pavle Tivejski",
+          "intro": "Pavle Tivejski ubraja se među rane hrišćanske pustinjake. Njegov spomen u crkvenom predanju povezan je sa životom u samoći i odricanjem od bogatstva radi posvećenosti Bogu.",
+          "body": [
+            "Žitije govori da je nasledio imanje u Egiptu, ali se, suočen sa pretnjom progona i porodičnim sporom, povukao u pustinju. Tamo je ostao u dugom podvigu. Predanje posebno opisuje susret sa Svetim Antonijem Velikim, koji je u Pavlu prepoznao dubinu duhovnog života. Taj susret pokazuje da se vrednost nečijeg truda ne meri njegovom javnošću ili slavom. Pavle je ostao poznat upravo po životu daleko od javnog priznanja."
+          ],
+          "takeaway": "Skriven i nenametljiv trud može biti dragocen i kada ga drugi dugo ne primećuju."
+        }
+      }
+    },
+    {
+      "id": "peter-chains",
+      "revision": 1,
+      "type": "feast",
+      "subtype": "feast",
+      "source_ids": [
+        "mcp-january-29"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Часне вериге Светог апостола Петра",
+          "intro": "Овај спомен односи се на окове Светог апостола Петра и његово чудесно избављење из тамнице. Реч је о посебном празничном поводу, различитом од заједничког празника апостола Петра и Павла.",
+          "body": [
+            "Дела апостолска описују Петра заточеног под стражом, док се Црква моли за њега. Анђео га буди и изводи из тамнице, а окови спадају са његових руку. Предање затим говори о чувању и поштовању верига као сведочанства тог догађаја. Њихов значај није у самом предмету одвојеном од вере, него у сећању на апостолско страдање и Божју помоћ."
+          ],
+          "takeaway": "У времену ограничења и неизвесности, молитва за другога остаје начин да не буде остављен сам у својој невољи."
+        },
+        "sr-Latn": {
+          "title": "Časne verige Svetog apostola Petra",
+          "intro": "Ovaj spomen odnosi se na okove Svetog apostola Petra i njegovo čudesno izbavljenje iz tamnice. Reč je o posebnom prazničnom povodu, različitom od zajedničkog praznika apostola Petra i Pavla.",
+          "body": [
+            "Dela apostolska opisuju Petra zatočenog pod stražom, dok se Crkva moli za njega. Anđeo ga budi i izvodi iz tamnice, a okovi spadaju sa njegovih ruku. Predanje zatim govori o čuvanju i poštovanju veriga kao svedočanstva tog događaja. Njihov značaj nije u samom predmetu odvojenom od vere, nego u sećanju na apostolsko stradanje i Božju pomoć."
+          ],
+          "takeaway": "U vremenu ograničenja i neizvesnosti, molitva za drugoga ostaje način da ne bude ostavljen sam u svojoj nevolji."
+        }
+      }
+    },
+    {
+      "id": "anthony-great",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-30"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Преподобни Антоније Велики",
+          "intro": "Антоније Велики једна је од најпознатијих личности раног монаштва. Његов живот у египатској пустињи постао је подстицај многима који су желели да се посвете молитви и духовном подвигу.",
+          "body": [
+            "После смрти родитеља збринуо је сестру, разделио свој део имања и започео подвижнички живот. Житије описује дугу борбу са искушењима, али и ученике који су му долазили по савет. Иако је живео у самоћи, није био равнодушан према Цркви. Извор помиње његову подршку хришћанима у Александрији и одбрану вере у време спорова. Његов ауторитет произлазио је из начина живота, а не само из изговорених поука."
+          ],
+          "takeaway": "Савет добија тежину када је потврђен стрпљивим радом на сопственом животу и пажњом према другима."
+        },
+        "sr-Latn": {
+          "title": "Prepodobni Antonije Veliki",
+          "intro": "Antonije Veliki jedna je od najpoznatijih ličnosti ranog monaštva. Njegov život u egipatskoj pustinji postao je podsticaj mnogima koji su želeli da se posvete molitvi i duhovnom podvigu.",
+          "body": [
+            "Posle smrti roditelja zbrinuo je sestru, razdelio svoj deo imanja i započeo podvižnički život. Žitije opisuje dugu borbu sa iskušenjima, ali i učenike koji su mu dolazili po savet. Iako je živeo u samoći, nije bio ravnodušan prema Crkvi. Izvor pominje njegovu podršku hrišćanima u Aleksandriji i odbranu vere u vreme sporova. Njegov autoritet proizlazio je iz načina života, a ne samo iz izgovorenih pouka."
+          ],
+          "takeaway": "Savet dobija težinu kada je potvrđen strpljivim radom na sopstvenom životu i pažnjom prema drugima."
+        }
+      }
+    },
+    {
+      "id": "athanasius-alexandria",
+      "revision": 1,
+      "type": "saint",
+      "subtype": null,
+      "source_ids": [
+        "mcp-january-31"
+      ],
+      "content": {
+        "sr-Cyrl": {
+          "title": "Свети Атанасије Велики",
+          "intro": "Свети Атанасије био је архиепископ Александрије и један од најзначајнијих бранилаца православног исповедања вере у четвртом веку. Црква га памти по богословском раду и истрајности у служби.",
+          "body": [
+            "Његово житије описује рану повезаност са црквеном заједницом и касније старање о њој. У спору са аријанским учењем бранио је веру да је Син Божји истинити Бог. Та борба није остала само расправа међу ученим људима: донела му је противљење, удаљавање са епископске катедре и прогонства. Упркос томе наставио је да пише и поучава. Његов спомен наглашава повезаност тачног исповедања вере са животом и спасењем човека."
+          ],
+          "takeaway": "Упорност у истини тражи и стрпљење, јер плод одговорног рада није увек одмах видљив."
+        },
+        "sr-Latn": {
+          "title": "Sveti Atanasije Veliki",
+          "intro": "Sveti Atanasije bio je arhiepiskop Aleksandrije i jedan od najznačajnijih branilaca pravoslavnog ispovedanja vere u četvrtom veku. Crkva ga pamti po bogoslovskom radu i istrajnosti u službi.",
+          "body": [
+            "Njegovo žitije opisuje ranu povezanost sa crkvenom zajednicom i kasnije staranje o njoj. U sporu sa arijanskim učenjem branio je veru da je Sin Božji istiniti Bog. Ta borba nije ostala samo rasprava među učenim ljudima: donela mu je protivljenje, udaljavanje sa episkopske katedre i progonstva. Uprkos tome nastavio je da piše i poučava. Njegov spomen naglašava povezanost tačnog ispovedanja vere sa životom i spasenjem čoveka."
+          ],
+          "takeaway": "Upornost u istini traži i strpljenje, jer plod odgovornog rada nije uvek odmah vidljiv."
+        }
+      }
+    }
+  ]
+}

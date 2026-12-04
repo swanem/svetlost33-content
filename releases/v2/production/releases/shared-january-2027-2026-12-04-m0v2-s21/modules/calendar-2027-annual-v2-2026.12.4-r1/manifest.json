@@ -1,0 +1,26 @@
+{
+  "schema_version": "svetlost33-module-manifest-2",
+  "module_id": "calendar-2027-annual-v2",
+  "module_type": "calendar",
+  "version": "2026.12.4",
+  "revision": 1,
+  "key_id": "svetlost33-content-2026-key-1",
+  "capabilities": [
+    "annual-calendar-v2"
+  ],
+  "dependencies": [
+    {
+      "module_id": "library-annual-2026-r1",
+      "version": "2026.1.1"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/calendar.2027.json",
+      "bytes": 398183,
+      "sha256": "fef7a070ebda96b894ed9c1b36ae963614eec8bc8eb23c7b4b6a47b8d3d00c27",
+      "content_type": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}

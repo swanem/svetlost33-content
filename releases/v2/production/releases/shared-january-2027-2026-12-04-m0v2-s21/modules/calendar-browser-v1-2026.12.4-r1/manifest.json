@@ -1,0 +1,21 @@
+{
+  "schema_version": "svetlost33-module-manifest-2",
+  "module_id": "calendar-browser-v1",
+  "module_type": "library",
+  "version": "2026.12.4",
+  "revision": 1,
+  "key_id": "svetlost33-content-2026-key-1",
+  "capabilities": [
+    "calendar-browser-v1"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "data/calendar-browser-v1.json",
+      "bytes": 97930,
+      "sha256": "abd4934eb76dbf655c7e2e7f2a902f0f8df5b3726e5c04949a1dfdaadccbd95e",
+      "content_type": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}
