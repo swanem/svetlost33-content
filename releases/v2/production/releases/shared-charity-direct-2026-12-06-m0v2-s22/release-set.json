@@ -1,0 +1,127 @@
+{
+  "schema_version": "svetlost33-release-set-2",
+  "release_set_id": "shared-charity-direct-2026-12-06-m0v2-s22",
+  "sequence": 22,
+  "channel": "production",
+  "key_id": "svetlost33-content-2026-key-1",
+  "approved_platforms": [
+    "android",
+    "ios"
+  ],
+  "min_clients": {
+    "android": 89,
+    "ios": "0.1.41"
+  },
+  "modules": [
+    {
+      "module_id": "library-annual-2026-r1",
+      "module_type": "library",
+      "version": "2026.1.1",
+      "required": true,
+      "manifest_path": "releases/shared-prayers-2026-11-10-m0v2-s18/modules/library-annual-2026-r1-2026.1.1-r3/manifest.json",
+      "manifest_bytes": 3805,
+      "manifest_sha256": "0bc9e40f4940e6f9f6b86f1eadf11f2d802c19a9c277f3e0f993f7f53a633cfa",
+      "signature_path": "releases/shared-prayers-2026-11-10-m0v2-s18/modules/library-annual-2026-r1-2026.1.1-r3/manifest.sig"
+    },
+    {
+      "module_id": "daily-cycles-r1",
+      "module_type": "cycles",
+      "version": "2026.10.24",
+      "required": true,
+      "manifest_path": "releases/shared-psalm-cycle90-2026-10-24-m0v2-s16/modules/daily-cycles-r1-2026.10.24-r4/manifest.json",
+      "manifest_bytes": 1374,
+      "manifest_sha256": "3a823687a2ffe3d250d70ccf9cd08b06011054ec8556d4636e7654d2552edd2d",
+      "signature_path": "releases/shared-psalm-cycle90-2026-10-24-m0v2-s16/modules/daily-cycles-r1-2026.10.24-r4/manifest.sig"
+    },
+    {
+      "module_id": "calendar-2026-r1",
+      "module_type": "calendar",
+      "version": "2026.10.26",
+      "required": true,
+      "manifest_path": "releases/shared-gospel-2026-11-22-m0v2-s19/modules/calendar-2026-r1-2026.10.26-r5/manifest.json",
+      "manifest_bytes": 632,
+      "manifest_sha256": "e1f7831d5535a3fbf8f23c640942d99c0ba0ce4b34d6d08e4a01a5ef8d243b4f",
+      "signature_path": "releases/shared-gospel-2026-11-22-m0v2-s19/modules/calendar-2026-r1-2026.10.26-r5/manifest.sig"
+    },
+    {
+      "module_id": "organizations-v1",
+      "module_type": "organizations",
+      "version": "2026.12.6",
+      "required": false,
+      "manifest_path": "releases/shared-charity-direct-2026-12-06-m0v2-s22/modules/organizations-v1-2026.12.6-r4/manifest.json",
+      "manifest_bytes": 530,
+      "manifest_sha256": "85fecab80e9009f46822b27e5b73987bb96fa7a48cf53e3c63df90da9fba053b",
+      "signature_path": "releases/shared-charity-direct-2026-12-06-m0v2-s22/modules/organizations-v1-2026.12.6-r4/manifest.sig"
+    },
+    {
+      "module_id": "saints-v1",
+      "module_type": "library",
+      "version": "2026.12.2",
+      "required": false,
+      "manifest_path": "releases/shared-commemorations-2026-12-02-m0v2-s20/modules/saints-v1-2026.12.2-r1/manifest.json",
+      "manifest_bytes": 588,
+      "manifest_sha256": "52e641bb73146680ef6874c21b50571e146bc566109024d690b2f99d555fdeea",
+      "signature_path": "releases/shared-commemorations-2026-12-02-m0v2-s20/modules/saints-v1-2026.12.2-r1/manifest.sig"
+    },
+    {
+      "module_id": "liturgical-catalog-v1",
+      "module_type": "library",
+      "version": "2026.12.4",
+      "required": false,
+      "manifest_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/liturgical-catalog-v1-2026.12.4-r1/manifest.json",
+      "manifest_bytes": 698,
+      "manifest_sha256": "44ac5e71d70cdb10b50758a8db2b5544295eb61a64df38202e60eadbb637dac8",
+      "signature_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/liturgical-catalog-v1-2026.12.4-r1/manifest.sig"
+    },
+    {
+      "module_id": "calendar-browser-v1",
+      "module_type": "library",
+      "version": "2026.12.4",
+      "required": false,
+      "manifest_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/calendar-browser-v1-2026.12.4-r1/manifest.json",
+      "manifest_bytes": 533,
+      "manifest_sha256": "eb60557894d96de3f2d160267010d0f0043175fb383553951bbabfc218dad3ad",
+      "signature_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/calendar-browser-v1-2026.12.4-r1/manifest.sig"
+    },
+    {
+      "module_id": "saints-library-v2",
+      "module_type": "library",
+      "version": "2026.12.4",
+      "required": false,
+      "manifest_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/saints-library-v2-2026.12.4-r1/manifest.json",
+      "manifest_bytes": 527,
+      "manifest_sha256": "a884c51435a00df7fe3014caf3b7691e932a9ed0cf3c453012e2fb521a91aa71",
+      "signature_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/saints-library-v2-2026.12.4-r1/manifest.sig"
+    },
+    {
+      "module_id": "calendar-2026-annual-v2",
+      "module_type": "calendar",
+      "version": "2026.12.4",
+      "required": false,
+      "manifest_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/calendar-2026-annual-v2-2026.12.4-r1/manifest.json",
+      "manifest_bytes": 620,
+      "manifest_sha256": "68723813ad76e385698240b21c8b104c601c1617f6650eae2308451db4b724ef",
+      "signature_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/calendar-2026-annual-v2-2026.12.4-r1/manifest.sig"
+    },
+    {
+      "module_id": "calendar-2027-annual-v2",
+      "module_type": "calendar",
+      "version": "2026.12.4",
+      "required": false,
+      "manifest_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/calendar-2027-annual-v2-2026.12.4-r1/manifest.json",
+      "manifest_bytes": 620,
+      "manifest_sha256": "07e5213b39ca43a4f66b4d4c76df1fe4db9c497b6292baf1189bd64f99f96e28",
+      "signature_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/calendar-2027-annual-v2-2026.12.4-r1/manifest.sig"
+    },
+    {
+      "module_id": "daily-observances-2027",
+      "module_type": "library",
+      "version": "2026.12.4",
+      "required": false,
+      "manifest_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/daily-observances-2027-2026.12.4-r1/manifest.json",
+      "manifest_bytes": 799,
+      "manifest_sha256": "34e54572dd553360e6ad09b6122cd8489ffa59a693a0de7bbe2d93ab187dc989",
+      "signature_path": "releases/shared-january-2027-2026-12-04-m0v2-s21/modules/daily-observances-2027-2026.12.4-r1/manifest.sig"
+    }
+  ]
+}

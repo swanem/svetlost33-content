@@ -1,0 +1,21 @@
+{
+  "schema_version": "svetlost33-module-manifest-2",
+  "module_id": "organizations-v1",
+  "module_type": "organizations",
+  "version": "2026.12.6",
+  "revision": 4,
+  "key_id": "svetlost33-content-2026-key-1",
+  "capabilities": [
+    "organizations-v1"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "data/organizations-v1.json",
+      "bytes": 11073,
+      "sha256": "7eeaecad4bb814334af639a1b8a8ff74d846f7bf7ea7b8e0297c6c3607f2cba8",
+      "content_type": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}
